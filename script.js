@@ -1,10 +1,10 @@
 (function(){
     var script = {
- "start": "this.init(); this.syncPlaylists([this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist,this.mainPlayList])",
+ "start": "this.init(); this.syncPlaylists([this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist,this.mainPlayList])",
  "vrPolyfillScale": 1,
  "children": [
   "this.MainViewer",
-  "this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A"
+  "this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586"
  ],
  "id": "rootPlayer",
  "width": "100%",
@@ -55,315 +55,14 @@
  }
 },
 {
- "frames": [
-  {
-   "bottom": {
-    "class": "ImageResource",
-    "levels": [
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/d/0/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 8,
-      "colCount": 8,
-      "width": 4096,
-      "class": "TiledImageResourceLevel",
-      "height": 4096
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/d/1/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 4,
-      "colCount": 4,
-      "width": 2048,
-      "class": "TiledImageResourceLevel",
-      "height": 2048
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/d/2/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 2,
-      "colCount": 2,
-      "width": 1024,
-      "class": "TiledImageResourceLevel",
-      "height": 1024
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/d/3/{row}_{column}.jpg",
-      "tags": [
-       "ondemand",
-       "preload"
-      ],
-      "rowCount": 1,
-      "colCount": 1,
-      "width": 512,
-      "class": "TiledImageResourceLevel",
-      "height": 512
-     }
-    ]
-   },
-   "front": {
-    "class": "ImageResource",
-    "levels": [
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/f/0/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 8,
-      "colCount": 8,
-      "width": 4096,
-      "class": "TiledImageResourceLevel",
-      "height": 4096
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/f/1/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 4,
-      "colCount": 4,
-      "width": 2048,
-      "class": "TiledImageResourceLevel",
-      "height": 2048
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/f/2/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 2,
-      "colCount": 2,
-      "width": 1024,
-      "class": "TiledImageResourceLevel",
-      "height": 1024
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/f/3/{row}_{column}.jpg",
-      "tags": [
-       "ondemand",
-       "preload"
-      ],
-      "rowCount": 1,
-      "colCount": 1,
-      "width": 512,
-      "class": "TiledImageResourceLevel",
-      "height": 512
-     }
-    ]
-   },
-   "left": {
-    "class": "ImageResource",
-    "levels": [
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/l/0/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 8,
-      "colCount": 8,
-      "width": 4096,
-      "class": "TiledImageResourceLevel",
-      "height": 4096
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/l/1/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 4,
-      "colCount": 4,
-      "width": 2048,
-      "class": "TiledImageResourceLevel",
-      "height": 2048
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/l/2/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 2,
-      "colCount": 2,
-      "width": 1024,
-      "class": "TiledImageResourceLevel",
-      "height": 1024
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/l/3/{row}_{column}.jpg",
-      "tags": [
-       "ondemand",
-       "preload"
-      ],
-      "rowCount": 1,
-      "colCount": 1,
-      "width": 512,
-      "class": "TiledImageResourceLevel",
-      "height": 512
-     }
-    ]
-   },
-   "top": {
-    "class": "ImageResource",
-    "levels": [
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/u/0/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 8,
-      "colCount": 8,
-      "width": 4096,
-      "class": "TiledImageResourceLevel",
-      "height": 4096
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/u/1/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 4,
-      "colCount": 4,
-      "width": 2048,
-      "class": "TiledImageResourceLevel",
-      "height": 2048
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/u/2/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 2,
-      "colCount": 2,
-      "width": 1024,
-      "class": "TiledImageResourceLevel",
-      "height": 1024
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/u/3/{row}_{column}.jpg",
-      "tags": [
-       "ondemand",
-       "preload"
-      ],
-      "rowCount": 1,
-      "colCount": 1,
-      "width": 512,
-      "class": "TiledImageResourceLevel",
-      "height": 512
-     }
-    ]
-   },
-   "right": {
-    "class": "ImageResource",
-    "levels": [
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/r/0/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 8,
-      "colCount": 8,
-      "width": 4096,
-      "class": "TiledImageResourceLevel",
-      "height": 4096
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/r/1/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 4,
-      "colCount": 4,
-      "width": 2048,
-      "class": "TiledImageResourceLevel",
-      "height": 2048
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/r/2/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 2,
-      "colCount": 2,
-      "width": 1024,
-      "class": "TiledImageResourceLevel",
-      "height": 1024
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/r/3/{row}_{column}.jpg",
-      "tags": [
-       "ondemand",
-       "preload"
-      ],
-      "rowCount": 1,
-      "colCount": 1,
-      "width": 512,
-      "class": "TiledImageResourceLevel",
-      "height": 512
-     }
-    ]
-   },
-   "back": {
-    "class": "ImageResource",
-    "levels": [
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/b/0/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 8,
-      "colCount": 8,
-      "width": 4096,
-      "class": "TiledImageResourceLevel",
-      "height": 4096
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/b/1/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 4,
-      "colCount": 4,
-      "width": 2048,
-      "class": "TiledImageResourceLevel",
-      "height": 2048
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/b/2/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 2,
-      "colCount": 2,
-      "width": 1024,
-      "class": "TiledImageResourceLevel",
-      "height": 1024
-     },
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/b/3/{row}_{column}.jpg",
-      "tags": [
-       "ondemand",
-       "preload"
-      ],
-      "rowCount": 1,
-      "colCount": 1,
-      "width": 512,
-      "class": "TiledImageResourceLevel",
-      "height": 512
-     }
-    ]
-   },
-   "class": "CubicPanoramaFrame",
-   "thumbnailUrl": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_t.jpg"
-  }
- ],
- "label": "Edu Salon - Depan",
- "id": "panorama_28C48C10_267E_7525_41B2_CE07544D376E",
- "hfov": 360,
- "overlays": [
-  "this.overlay_379D278A_2788_1495_41B8_70069B42F244",
-  "this.overlay_374A6CC5_2788_149F_41C0_E36A4AE0E627"
- ],
- "pitch": 0,
- "adjacentPanoramas": [
-  {
-   "backwardYaw": -103.22,
-   "class": "AdjacentPanorama",
-   "yaw": -100.85,
-   "panorama": "this.panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF",
-   "distance": 1
-  },
-  {
-   "backwardYaw": 179.5,
-   "class": "AdjacentPanorama",
-   "yaw": 30.55,
-   "panorama": "this.panorama_28C90FBE_267E_535D_41B8_5B9BB902D06F",
-   "distance": 1
-  }
- ],
- "vfov": 180,
- "hfovMax": 130,
- "partial": false,
- "class": "Panorama",
- "thumbnailUrl": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_t.jpg"
-},
-{
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": 24.62,
+  "yaw": 0,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0D10A908_2888_3D95_41B4_4EF4B671D135",
+ "id": "panorama_28C48C10_267E_7525_41B2_CE07544D376E_camera",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -664,13 +363,24 @@
  "id": "panorama_2B35C8E8_2672_5EE5_41B8_8453D34C2DCF",
  "hfov": 360,
  "overlays": [
-  "this.overlay_321A720D_2616_CD3F_41BE_947594EAF101"
+  "this.overlay_321A720D_2616_CD3F_41BE_947594EAF101",
+  "this.overlay_0CA674CA_28F8_3495_41B6_4DBA0F2F9D13"
  ],
  "pitch": 0,
  "adjacentPanoramas": [
   {
+   "backwardYaw": 135.83,
    "class": "AdjacentPanorama",
-   "panorama": "this.panorama_2B390BD9_267E_B327_41C2_DF275FFDB05A"
+   "yaw": 2.82,
+   "panorama": "this.panorama_2B390BD9_267E_B327_41C2_DF275FFDB05A",
+   "distance": 1
+  },
+  {
+   "backwardYaw": 8.28,
+   "class": "AdjacentPanorama",
+   "yaw": 126.37,
+   "panorama": "this.panorama_2B3569C4_267D_DF2D_41A7_6E74446C2983",
+   "distance": 1
   }
  ],
  "vfov": 180,
@@ -678,6 +388,74 @@
  "partial": false,
  "class": "Panorama",
  "thumbnailUrl": "media/panorama_2B35C8E8_2672_5EE5_41B8_8453D34C2DCF_t.jpg"
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": 87.08,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_001F4A3F_2988_3FEB_41A1_0B25A3466E71",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": 91.57,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_01A5DAA5_2988_3C9F_419A_886B1F076FFB",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
 },
 {
  "frames": [
@@ -960,16 +738,16 @@
  "pitch": 0,
  "adjacentPanoramas": [
   {
-   "backwardYaw": -91.55,
+   "backwardYaw": -91.48,
    "class": "AdjacentPanorama",
-   "yaw": 90.2,
+   "yaw": 91.9,
    "panorama": "this.panorama_2B37C77B_267E_73DB_419B_118D1DAF0614",
    "distance": 1
   },
   {
-   "backwardYaw": -1.95,
+   "backwardYaw": -3.38,
    "class": "AdjacentPanorama",
-   "yaw": 96.82,
+   "yaw": 95.79,
    "panorama": "this.panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369",
    "distance": 1
   }
@@ -984,45 +762,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": 0.58,
+  "yaw": -83.68,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0BE80831_2888_3BF7_419D_2F17415CB8A8",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": -177.38,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0C0C784B_2888_3B94_41C3_A584E70FEFB7",
+ "id": "camera_01B0EAC2_2988_3C95_41AD_68BDF03A94E9",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -1086,6 +830,40 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
+  "yaw": 83.83,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_0018CA4B_2988_3FAB_41B1_4D548C7E41F3",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
   "yaw": 0,
   "pitch": 0
  },
@@ -1120,11 +898,45 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": -1.14,
+  "yaw": -0.5,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0DAC7977_2888_3C7C_41A6_2044C29952A5",
+ "id": "camera_004CAA89_2988_3C94_41C3_4B2E44950905",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": -44.17,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_002DD9E4_2988_3C9C_40FA_7E68E160A180",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -1430,11 +1242,8 @@
  "pitch": 0,
  "adjacentPanoramas": [
   {
-   "backwardYaw": 76.54,
    "class": "AdjacentPanorama",
-   "yaw": -155.38,
-   "panorama": "this.panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5",
-   "distance": 1
+   "panorama": "this.panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5"
   }
  ],
  "vfov": 180,
@@ -1444,48 +1253,184 @@
  "thumbnailUrl": "media/panorama_2B3644FF_267F_D6DB_41C1_83DF84AA12FD_t.jpg"
 },
 {
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": 87.08,
-  "pitch": 0
+ "footerHeight": 5,
+ "shadowBlurRadius": 6,
+ "id": "window_0A7FE6CB_2888_14AB_41B3_6CDFD163A93E",
+ "closeButtonPaddingLeft": 0,
+ "width": 300,
+ "paddingBottom": 0,
+ "closeButtonPaddingBottom": 0,
+ "scrollBarWidth": 10,
+ "closeButtonBorderRadius": 11,
+ "borderRadius": 5,
+ "shadowOpacity": 0.5,
+ "bodyPaddingLeft": 5,
+ "closeButtonPressedIconColor": "#FFFFFF",
+ "layout": "vertical",
+ "closeButtonRollOverBackgroundColor": [
+  "#C13535"
+ ],
+ "paddingLeft": 0,
+ "borderSize": 0,
+ "titlePaddingLeft": 5,
+ "verticalAlign": "middle",
+ "minHeight": 20,
+ "headerBackgroundOpacity": 1,
+ "titleTextDecoration": "none",
+ "headerVerticalAlign": "middle",
+ "modal": true,
+ "backgroundColorRatios": [],
+ "closeButtonBackgroundOpacity": 1,
+ "closeButtonIconWidth": 12,
+ "bodyBorderSize": 0,
+ "scrollBarOpacity": 0.5,
+ "hideEffect": {
+  "easing": "cubic_in_out",
+  "duration": 500,
+  "class": "FadeOutEffect"
  },
- "class": "PanoramaCamera",
- "id": "camera_0C207868_2888_3B94_41C2_5B01B080D0B0",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
+ "titleFontSize": "5.07vmin",
+ "minWidth": 20,
+ "headerBackgroundColorDirection": "vertical",
+ "scrollBarColor": "#000000",
+ "scrollBarVisible": "rollOver",
+ "bodyPaddingTop": 5,
+ "gap": 10,
+ "height": 300,
+ "shadowHorizontalLength": 3,
+ "bodyPaddingBottom": 5,
+ "closeButtonPaddingTop": 0,
+ "title": "Deluxe Room",
+ "closeButtonIconHeight": 12,
+ "backgroundColor": [],
+ "closeButtonBackgroundColor": [
+  "#FFFFFF"
+ ],
+ "titlePaddingTop": 5,
+ "headerPaddingBottom": 10,
+ "shadowVerticalLength": 0,
+ "paddingTop": 0,
+ "veilColor": [
+  "#000000",
+  "#000000"
+ ],
+ "bodyBackgroundOpacity": 1,
+ "titlePaddingRight": 5,
+ "headerBorderSize": 0,
+ "bodyBackgroundColorDirection": "vertical",
+ "veilColorRatios": [
+  0,
+  1
+ ],
+ "titleFontColor": "#000000",
+ "closeButtonRollOverBackgroundColorRatios": [
+  0
+ ],
+ "shadowSpread": 1,
+ "shadow": true,
+ "headerBorderColor": "#000000",
+ "footerBackgroundColor": [
+  "#FFFFFF",
+  "#EEEEEE",
+  "#DDDDDD"
+ ],
+ "titlePaddingBottom": 5,
+ "footerBackgroundColorDirection": "vertical",
+ "footerBackgroundColorRatios": [
+  0,
+  0.9,
+  1
+ ],
+ "children": [
+  "this.htmlText_0A7416CB_2888_14AB_4171_81ECE95E484D"
+ ],
+ "closeButtonBackgroundColorDirection": "vertical",
+ "veilOpacity": 0.4,
+ "veilColorDirection": "horizontal",
+ "backgroundOpacity": 1,
+ "shadowColor": "#000000",
+ "closeButtonBorderColor": "#000000",
+ "titleFontWeight": "bold",
+ "paddingRight": 0,
+ "closeButtonIconLineWidth": 2,
+ "veilShowEffect": {
+  "easing": "cubic_in_out",
+  "duration": 500,
+  "class": "FadeInEffect"
+ },
+ "overflow": "scroll",
+ "headerPaddingLeft": 10,
+ "bodyBackgroundColor": [
+  "#FFFFFF",
+  "#DDDDDD",
+  "#FFFFFF"
+ ],
+ "footerBackgroundOpacity": 1,
+ "closeButtonPressedBackgroundColor": [
+  "#3A1D1F"
+ ],
+ "propagateClick": false,
+ "closeButtonRollOverIconColor": "#FFFFFF",
+ "headerPaddingRight": 10,
+ "closeButtonPressedBackgroundColorRatios": [
+  0
+ ],
+ "class": "Window",
+ "veilHideEffect": {
+  "easing": "cubic_in_out",
+  "duration": 500,
+  "class": "FadeOutEffect"
+ },
+ "bodyBorderColor": "#000000",
+ "headerBackgroundColor": [
+  "#DDDDDD",
+  "#EEEEEE",
+  "#FFFFFF"
+ ],
+ "footerBorderColor": "#000000",
+ "horizontalAlign": "center",
+ "titleFontStyle": "normal",
+ "backgroundColorDirection": "vertical",
+ "footerBorderSize": 0,
+ "bodyBackgroundColorRatios": [
+  0,
+  0.5,
+  1
+ ],
+ "closeButtonIconColor": "#000000",
+ "titleFontFamily": "Times New Roman",
+ "scrollBarMargin": 2,
+ "closeButtonPaddingRight": 0,
+ "bodyPaddingRight": 5,
+ "closeButtonBackgroundColorRatios": [
+  0.28
+ ],
+ "headerPaddingTop": 10,
+ "showEffect": {
+  "easing": "cubic_in_out",
+  "duration": 500,
+  "class": "FadeInEffect"
+ },
+ "data": {
+  "name": "Window52772"
+ },
+ "contentOpaque": false,
+ "closeButtonBorderSize": 0,
+ "headerBackgroundColorRatios": [
+  0,
+  0.1,
+  1
+ ]
 },
 {
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": -86.92,
+  "yaw": 176.62,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0D32991D_2888_3DAF_41BA_BD5530914577",
+ "id": "camera_01284B48_2988_3D95_41B0_0C8B05FA1693",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -1786,25 +1731,25 @@
  "id": "panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369",
  "hfov": 360,
  "overlays": [
-  "this.overlay_3B6666F6_2632_F2ED_41C3_A27983CDC21A",
-  "this.overlay_28D5C2FE_2798_0C6D_41B5_5A225F590EC7",
   "this.overlay_37FE4684_2788_F49D_41C1_4E3F24C783BE",
   "this.overlay_37AE4FED_2788_346C_41B9_2CF26FEC1378",
-  "this.overlay_0A860E1C_2898_37AD_4166_D5BA4AF97121"
+  "this.overlay_0A860E1C_2898_37AD_4166_D5BA4AF97121",
+  "this.overlay_0EEBC058_2888_0BB5_41BA_9420AD073F88",
+  "this.overlay_0E426C65_2888_FB9F_418E_BE0F41ED277E"
  ],
  "pitch": 0,
  "adjacentPanoramas": [
   {
-   "backwardYaw": 68.99,
+   "backwardYaw": 70.59,
    "class": "AdjacentPanorama",
-   "yaw": -85.31,
+   "yaw": -86.05,
    "panorama": "this.panorama_2B3A29D6_267E_FF2D_41BE_B6F10CDABB23",
    "distance": 1
   },
   {
-   "backwardYaw": 96.82,
+   "backwardYaw": 95.79,
    "class": "AdjacentPanorama",
-   "yaw": -1.95,
+   "yaw": -3.38,
    "panorama": "this.panorama_28C57499_267F_F527_41B2_B3F5708CDB62",
    "distance": 1
   },
@@ -1816,9 +1761,9 @@
    "distance": 1
   },
   {
-   "backwardYaw": -153.75,
+   "backwardYaw": -153.5,
    "class": "AdjacentPanorama",
-   "yaw": -95.39,
+   "yaw": -95,
    "panorama": "this.panorama_28C90FBE_267E_535D_41B8_5B9BB902D06F",
    "distance": 1
   }
@@ -1828,6 +1773,142 @@
  "partial": false,
  "class": "Panorama",
  "thumbnailUrl": "media/panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369_t.jpg"
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": 0.58,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_00317A05_2988_3F9F_41C1_41D735FF97C7",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": -2.87,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_003BCA0D_2988_3FAF_41B4_46092B49B480",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": -25.15,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_01CDCB28_2988_3D95_41C0_6DCC515D9CE1",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": 0,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "panorama_2B35C8E8_2672_5EE5_41B8_8453D34C2DCF_camera",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
 },
 {
  "frames": [
@@ -2110,16 +2191,16 @@
  "pitch": 0,
  "adjacentPanoramas": [
   {
-   "backwardYaw": 30.55,
+   "backwardYaw": 27.12,
    "class": "AdjacentPanorama",
    "yaw": 179.5,
    "panorama": "this.panorama_28C48C10_267E_7525_41B2_CE07544D376E",
    "distance": 1
   },
   {
-   "backwardYaw": -95.39,
+   "backwardYaw": -95,
    "class": "AdjacentPanorama",
-   "yaw": -153.75,
+   "yaw": -153.5,
    "panorama": "this.panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369",
    "distance": 1
   }
@@ -2131,32 +2212,14 @@
  "thumbnailUrl": "media/panorama_28C90FBE_267E_535D_41B8_5B9BB902D06F_t.jpg"
 },
 {
- "duration": 5000,
- "id": "album_382ECE18_2799_F7B5_41C3_522099C910BE_2",
- "width": 1600,
- "label": "Suite Room",
- "image": {
-  "class": "ImageResource",
-  "levels": [
-   {
-    "url": "media/album_382ECE18_2799_F7B5_41C3_522099C910BE_2.jpeg",
-    "class": "ImageResourceLevel"
-   }
-  ]
- },
- "class": "Photo",
- "thumbnailUrl": "media/album_382ECE18_2799_F7B5_41C3_522099C910BE_2_t.jpg",
- "height": 900
-},
-{
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": 0,
+  "yaw": 15.01,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "panorama_2B35C8E8_2672_5EE5_41B8_8453D34C2DCF_camera",
+ "id": "camera_01B8DACE_2988_3CAD_41A7_AD4C26B9A875",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -2186,11 +2249,79 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": 79.15,
+  "yaw": -67.72,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0CEF08FD_2888_3C6F_41B2_7E7CBDD7A025",
+ "id": "camera_01763B7D_2988_3C6F_4162_B8D83488D565",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": 88.52,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_01258B3C_2988_3DED_41C4_1B63861662AD",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": 179.19,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_018A7AE2_2988_3C95_41B0_D40340DC0F30",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -2251,44 +2382,13 @@
  }
 },
 {
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": 88.45,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0D99395E_2888_3DAD_41B8_B86055FF0F47",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
  "adjacentPanoramas": [
   {
+   "backwardYaw": 126.37,
    "class": "AdjacentPanorama",
-   "panorama": "this.panorama_2B35C8E8_2672_5EE5_41B8_8453D34C2DCF"
+   "yaw": 8.28,
+   "panorama": "this.panorama_2B35C8E8_2672_5EE5_41B8_8453D34C2DCF",
+   "distance": 1
   }
  ],
  "frames": [
@@ -2575,6 +2675,40 @@
  "thumbnailUrl": "media/panorama_2B3569C4_267D_DF2D_41A7_6E74446C2983_t.jpg"
 },
 {
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": -86.92,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_01924AEB_2988_3C6B_41A1_520F9F764707",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
  "frames": [
   {
    "bottom": {
@@ -2850,21 +2984,21 @@
  "hfov": 360,
  "overlays": [
   "this.overlay_3E04D332_2612_F365_41A7_40D4BE951567",
-  "this.overlay_3C5F2F4C_2636_533D_41C0_8F8279D110D4"
+  "this.overlay_0CEAA08A_2888_0C95_41C0_ADA39D02C912"
  ],
  "pitch": 0,
  "adjacentPanoramas": [
   {
    "backwardYaw": 116.06,
    "class": "AdjacentPanorama",
-   "yaw": -109.79,
+   "yaw": -110.36,
    "panorama": "this.panorama_2B388135_267E_4F6F_4191_5FDEEED90203",
    "distance": 1
   },
   {
-   "backwardYaw": -1.29,
+   "backwardYaw": -2.46,
    "class": "AdjacentPanorama",
-   "yaw": -95.14,
+   "yaw": -96.17,
    "panorama": "this.panorama_2B37F63F_267E_555B_41B9_71F1D9ED03C8",
    "distance": 1
   }
@@ -2879,11 +3013,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": 178.05,
+  "yaw": -109.41,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0D8B4966_2888_3D9D_41B9_B80618BE90B4",
+ "id": "camera_02A1FBA4_2988_3C9D_41AC_F61E8CC0C523",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -3189,9 +3323,9 @@
  "pitch": 0,
  "adjacentPanoramas": [
   {
-   "backwardYaw": 2.62,
+   "backwardYaw": 1.73,
    "class": "AdjacentPanorama",
-   "yaw": 178.86,
+   "yaw": 179.6,
    "panorama": "this.panorama_2B35392F_267D_BF7B_41AF_DD6B16BA0E5D",
    "distance": 1
   }
@@ -3203,24 +3337,6 @@
  "thumbnailUrl": "media/panorama_2B3618B1_267E_5D67_41AB_A4F2E89E5270_t.jpg"
 },
 {
- "duration": 5000,
- "id": "album_382ECE18_2799_F7B5_41C3_522099C910BE_3",
- "width": 1600,
- "label": "Suite Toilet",
- "image": {
-  "class": "ImageResource",
-  "levels": [
-   {
-    "url": "media/album_382ECE18_2799_F7B5_41C3_522099C910BE_3.jpeg",
-    "class": "ImageResourceLevel"
-   }
-  ]
- },
- "class": "Photo",
- "thumbnailUrl": "media/album_382ECE18_2799_F7B5_41C3_522099C910BE_3_t.jpg",
- "height": 900
-},
-{
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
@@ -3229,6 +3345,40 @@
  },
  "class": "PanoramaCamera",
  "id": "panorama_28C90FBE_267E_535D_41B8_5B9BB902D06F_camera",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": -0.44,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_01641B72_2988_3C75_41C1_199823EFE35F",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -3427,11 +3577,12 @@
    "class": "PanoramaPlayListItem"
   },
   {
-   "media": "this.album_382ECE18_2799_F7B5_41C3_522099C910BE",
+   "camera": "this.panorama_02661891_2988_3CB4_41B4_05537BEBAA51_camera",
+   "media": "this.panorama_02661891_2988_3CB4_41B4_05537BEBAA51",
    "end": "this.trigger('tourEnded')",
    "begin": "this.setEndToItemIndex(this.mainPlayList, 24, 0)",
-   "player": "this.MainViewerPhotoAlbumPlayer",
-   "class": "PhotoAlbumPlayListItem"
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
   }
  ]
 },
@@ -3439,11 +3590,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": -0.44,
+  "yaw": 14.01,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0DF0D993_2888_3CBB_41BF_8D485C464382",
+ "id": "camera_013C3B51_2988_3DB4_41B6_20BD20EFADFB",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -3473,11 +3624,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": -98.24,
+  "yaw": 178.47,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0C73B88E_2888_3CAD_41B3_F186B3F6D371",
+ "id": "camera_000B2A2A_2988_3F94_4103_0BFB1E333600",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -3786,14 +3937,14 @@
   {
    "backwardYaw": -152.17,
    "class": "AdjacentPanorama",
-   "yaw": 93.7,
+   "yaw": 96.32,
    "panorama": "this.panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF",
    "distance": 1
   },
   {
-   "backwardYaw": -85.31,
+   "backwardYaw": -86.05,
    "class": "AdjacentPanorama",
-   "yaw": 68.99,
+   "yaw": 70.59,
    "panorama": "this.panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369",
    "distance": 1
   }
@@ -3803,176 +3954,6 @@
  "partial": false,
  "class": "Panorama",
  "thumbnailUrl": "media/panorama_2B3A29D6_267E_FF2D_41BE_B6F10CDABB23_t.jpg"
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": 0,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_camera",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": 83.1,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0DDEE983_2888_3C94_4178_3CEB7AFEC932",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": -22.49,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0D67894A_2888_3D94_41A3_F1FBD1B17C17",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": -90.73,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0C39A85F_2888_3BAB_41BE_9EAFBDAD112F",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": 0,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "panorama_2B396C99_267E_5527_41C2_69620C2FFFB0_camera",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
 },
 {
  "frames": [
@@ -4257,23 +4238,23 @@
  "pitch": 0,
  "adjacentPanoramas": [
   {
-   "backwardYaw": 89.27,
+   "backwardYaw": 90.94,
    "class": "AdjacentPanorama",
-   "yaw": 81.76,
+   "yaw": 82.82,
    "panorama": "this.panorama_2B396C99_267E_5527_41C2_69620C2FFFB0",
    "distance": 1
   },
   {
    "backwardYaw": -92.92,
    "class": "AdjacentPanorama",
-   "yaw": -126.21,
+   "yaw": -124.51,
    "panorama": "this.panorama_2B342924_2672_7F6D_41BC_EF60FF649C39",
    "distance": 1
   },
   {
-   "backwardYaw": -95.14,
+   "backwardYaw": -96.17,
    "class": "AdjacentPanorama",
-   "yaw": -1.29,
+   "yaw": -2.46,
    "panorama": "this.panorama_28CA9D6D_267D_B7FF_41C2_FD4D75CE5015",
    "distance": 1
   }
@@ -4569,21 +4550,21 @@
   {
    "backwardYaw": 86.8,
    "class": "AdjacentPanorama",
-   "yaw": 2.93,
+   "yaw": -0.81,
    "panorama": "this.panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5",
    "distance": 1
   },
   {
-   "backwardYaw": 81.76,
+   "backwardYaw": 82.82,
    "class": "AdjacentPanorama",
-   "yaw": 89.27,
+   "yaw": 90.94,
    "panorama": "this.panorama_2B37F63F_267E_555B_41B9_71F1D9ED03C8",
    "distance": 1
   },
   {
-   "backwardYaw": 88.52,
+   "backwardYaw": 88.02,
    "class": "AdjacentPanorama",
-   "yaw": -89.18,
+   "yaw": -88.43,
    "panorama": "this.panorama_28C46C2C_267E_557D_41BE_49AEF92D7514",
    "distance": 1
   }
@@ -4598,11 +4579,113 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": -2.51,
+  "yaw": 0,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0C1FF83A_2888_3BF5_41B0_2F27559F004F",
+ "id": "panorama_2B396C99_267E_5527_41C2_69620C2FFFB0_camera",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": 0,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_camera",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": 0,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "panorama_2B388135_267E_4F6F_4191_5FDEEED90203_camera",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": -152.88,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_01ED7B0B_2988_3DAB_41BE_5B68C47AEE46",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -4666,147 +4749,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": 94.69,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0E3229D1_2888_3CB7_41BF_FBFCA9FE7AE7",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": 178.71,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0CDDA8E1_2888_3C94_41C1_78AC3D97C7A7",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
   "yaw": 0,
   "pitch": 0
  },
  "class": "PanoramaCamera",
  "id": "panorama_2B37F63F_267E_555B_41B9_71F1D9ED03C8_camera",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": 55.83,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0D247925_2888_3D9F_4133_D65609CBF784",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": 0,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "panorama_2B388135_267E_4F6F_4191_5FDEEED90203_camera",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -5116,14 +5063,14 @@
   {
    "backwardYaw": 179.56,
    "class": "AdjacentPanorama",
-   "yaw": 177.49,
+   "yaw": 177.13,
    "panorama": "this.panorama_2B390BD9_267E_B327_41C2_DF275FFDB05A",
    "distance": 1
   },
   {
    "backwardYaw": 112.28,
    "class": "AdjacentPanorama",
-   "yaw": -124.17,
+   "yaw": -127.26,
    "panorama": "this.panorama_2B342924_2672_7F6D_41BC_EF60FF649C39",
    "distance": 1
   },
@@ -5145,11 +5092,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": 84.61,
+  "yaw": 83.1,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0D77F942_2888_3D94_4157_A4BFA4B8B6D0",
+ "id": "camera_01119B67_2988_3D9C_418C_B3CAC4892330",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -5179,165 +5126,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": -94.81,
+  "yaw": -53.63,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0E46D9F6_2888_3C7D_41C1_E40061AA6B3A",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": 90.82,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0CBBF8CB_2888_3C94_416E_5487EA9C0681",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "duration": 5000,
- "id": "album_382ECE18_2799_F7B5_41C3_522099C910BE_0",
- "width": 1600,
- "label": "Suite Bed",
- "image": {
-  "class": "ImageResource",
-  "levels": [
-   {
-    "url": "media/album_382ECE18_2799_F7B5_41C3_522099C910BE_0.jpeg",
-    "class": "ImageResourceLevel"
-   }
-  ]
- },
- "class": "Photo",
- "thumbnailUrl": "media/album_382ECE18_2799_F7B5_41C3_522099C910BE_0_t.jpg",
- "height": 900
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": 178.26,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0C337857_2888_3BBB_41B7_8D332A317C75",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": 26.25,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0E7689FF_2888_3C6C_41BA_B0894C55780A",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": 14.01,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0DBCE96E_2888_3C6D_4194_947A655B5249",
+ "id": "camera_01FB2B20_2988_3D95_41B9_F9F609EED664",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -5401,11 +5194,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": -63.94,
+  "yaw": 27.83,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0CABD8D3_2888_3CBB_41BC_2B43722F1D6B",
+ "id": "camera_014BDB8F_2988_3CAB_41BC_687800D3E9C2",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -5432,11 +5225,262 @@
  }
 },
 {
- "id": "album_382ECE18_2799_F7B5_41C3_522099C910BE",
- "playList": "this.album_382ECE18_2799_F7B5_41C3_522099C910BE_AlbumPlayList",
- "label": "Photo Album WhatsApp Image 2026-02-04 at 16.07.45 (1)",
- "class": "PhotoAlbum",
- "thumbnailUrl": "media/album_382ECE18_2799_F7B5_41C3_522099C910BE_t.png"
+ "mouseControlMode": "drag_acceleration",
+ "viewerArea": "this.MainViewer",
+ "displayPlaybackBar": true,
+ "class": "PanoramaPlayer",
+ "id": "MainViewerPanoramaPlayer",
+ "touchControlMode": "drag_rotation",
+ "gyroscopeVerticalDraggingEnabled": true
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": 55.49,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_01E3FAFF_2988_3C6B_41B6_800C8CED17CC",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "class": "PlayList",
+ "id": "ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist",
+ "items": [
+  {
+   "camera": "this.panorama_2B3569C4_267D_DF2D_41A7_6E74446C2983_camera",
+   "media": "this.panorama_2B3569C4_267D_DF2D_41A7_6E74446C2983",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 0, 1)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_2B35C8E8_2672_5EE5_41B8_8453D34C2DCF_camera",
+   "media": "this.panorama_2B35C8E8_2672_5EE5_41B8_8453D34C2DCF",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 1, 2)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_2B390BD9_267E_B327_41C2_DF275FFDB05A_camera",
+   "media": "this.panorama_2B390BD9_267E_B327_41C2_DF275FFDB05A",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 2, 3)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_2B342924_2672_7F6D_41BC_EF60FF649C39_camera",
+   "media": "this.panorama_2B342924_2672_7F6D_41BC_EF60FF649C39",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 3, 4)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_2B3DDB1D_267E_D35F_419D_FA6BF969B204_camera",
+   "media": "this.panorama_2B3DDB1D_267E_D35F_419D_FA6BF969B204",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 4, 5)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_2B37F63F_267E_555B_41B9_71F1D9ED03C8_camera",
+   "media": "this.panorama_2B37F63F_267E_555B_41B9_71F1D9ED03C8",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 5, 6)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_28CA9D6D_267D_B7FF_41C2_FD4D75CE5015_camera",
+   "media": "this.panorama_28CA9D6D_267D_B7FF_41C2_FD4D75CE5015",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 6, 7)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_2B388135_267E_4F6F_4191_5FDEEED90203_camera",
+   "media": "this.panorama_2B388135_267E_4F6F_4191_5FDEEED90203",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 7, 8)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_2B3870AA_267F_CD65_415C_F980C9AE0AF9_camera",
+   "media": "this.panorama_2B3870AA_267F_CD65_415C_F980C9AE0AF9",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 8, 9)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_2B396C99_267E_5527_41C2_69620C2FFFB0_camera",
+   "media": "this.panorama_2B396C99_267E_5527_41C2_69620C2FFFB0",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 9, 10)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_camera",
+   "media": "this.panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 10, 11)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_2B3644FF_267F_D6DB_41C1_83DF84AA12FD_camera",
+   "media": "this.panorama_2B3644FF_267F_D6DB_41C1_83DF84AA12FD",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 11, 12)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_28C46C2C_267E_557D_41BE_49AEF92D7514_camera",
+   "media": "this.panorama_28C46C2C_267E_557D_41BE_49AEF92D7514",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 12, 13)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_2B393024_267E_4D6D_419A_8DDEE1B9EED1_camera",
+   "media": "this.panorama_2B393024_267E_4D6D_419A_8DDEE1B9EED1",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 13, 14)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369_camera",
+   "media": "this.panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 14, 15)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_28C57499_267F_F527_41B2_B3F5708CDB62_camera",
+   "media": "this.panorama_28C57499_267F_F527_41B2_B3F5708CDB62",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 15, 16)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_2B37C77B_267E_73DB_419B_118D1DAF0614_camera",
+   "media": "this.panorama_2B37C77B_267E_73DB_419B_118D1DAF0614",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 16, 17)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_28C90FBE_267E_535D_41B8_5B9BB902D06F_camera",
+   "media": "this.panorama_28C90FBE_267E_535D_41B8_5B9BB902D06F",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 17, 18)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_28C48C10_267E_7525_41B2_CE07544D376E_camera",
+   "media": "this.panorama_28C48C10_267E_7525_41B2_CE07544D376E",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 18, 19)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_camera",
+   "media": "this.panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 19, 20)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_2B3A29D6_267E_FF2D_41BE_B6F10CDABB23_camera",
+   "media": "this.panorama_2B3A29D6_267E_FF2D_41BE_B6F10CDABB23",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 20, 21)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_2B35392F_267D_BF7B_41AF_DD6B16BA0E5D_camera",
+   "media": "this.panorama_2B35392F_267D_BF7B_41AF_DD6B16BA0E5D",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 21, 22)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_2B3618B1_267E_5D67_41AB_A4F2E89E5270_camera",
+   "media": "this.panorama_2B3618B1_267E_5D67_41AB_A4F2E89E5270",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 22, 23)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_2B3AAB32_267E_B365_419E_BB9E049CE849_camera",
+   "media": "this.panorama_2B3AAB32_267E_B365_419E_BB9E049CE849",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 23, 24)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  },
+  {
+   "camera": "this.panorama_02661891_2988_3CB4_41B4_05537BEBAA51_camera",
+   "media": "this.panorama_02661891_2988_3CB4_41B4_05537BEBAA51",
+   "begin": "this.setEndToItemIndex(this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist, 24, 0)",
+   "player": "this.MainViewerPanoramaPlayer",
+   "class": "PanoramaPlayListItem"
+  }
+ ]
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": 0,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "panorama_2B3569C4_267D_DF2D_41A7_6E74446C2983_camera",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
 },
 {
  "footerHeight": 5,
@@ -5475,7 +5519,7 @@
   "duration": 500,
   "class": "FadeOutEffect"
  },
- "titleFontSize": "5vmin",
+ "titleFontSize": "5.07vmin",
  "minWidth": 20,
  "headerBackgroundColorDirection": "vertical",
  "scrollBarColor": "#000000",
@@ -5612,11 +5656,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": 16.38,
+  "yaw": -84.21,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0CFF98F6_2888_3C7C_4194_D4B11E9E5448",
+ "id": "camera_02B51BB1_2988_3CF7_41AD_08E6C1DD703F",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -5646,11 +5690,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": 27.83,
+  "yaw": -89.06,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0E0299C0_2888_3C95_4188_0831D9C22B64",
+ "id": "camera_00165A36_2988_3FFD_41C1_E0A07569BF75",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -5675,254 +5719,6 @@
   ],
   "restartMovementOnUserInteraction": false
  }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": 0,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "panorama_2B3569C4_267D_DF2D_41A7_6E74446C2983_camera",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": -91.43,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0C5A5878_2888_3C75_41B0_B871A61A7E0E",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "class": "PlayList",
- "id": "ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist",
- "items": [
-  {
-   "camera": "this.panorama_2B3569C4_267D_DF2D_41A7_6E74446C2983_camera",
-   "media": "this.panorama_2B3569C4_267D_DF2D_41A7_6E74446C2983",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 0, 1)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_2B35C8E8_2672_5EE5_41B8_8453D34C2DCF_camera",
-   "media": "this.panorama_2B35C8E8_2672_5EE5_41B8_8453D34C2DCF",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 1, 2)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_2B390BD9_267E_B327_41C2_DF275FFDB05A_camera",
-   "media": "this.panorama_2B390BD9_267E_B327_41C2_DF275FFDB05A",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 2, 3)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_2B342924_2672_7F6D_41BC_EF60FF649C39_camera",
-   "media": "this.panorama_2B342924_2672_7F6D_41BC_EF60FF649C39",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 3, 4)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_2B3DDB1D_267E_D35F_419D_FA6BF969B204_camera",
-   "media": "this.panorama_2B3DDB1D_267E_D35F_419D_FA6BF969B204",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 4, 5)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_2B37F63F_267E_555B_41B9_71F1D9ED03C8_camera",
-   "media": "this.panorama_2B37F63F_267E_555B_41B9_71F1D9ED03C8",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 5, 6)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_28CA9D6D_267D_B7FF_41C2_FD4D75CE5015_camera",
-   "media": "this.panorama_28CA9D6D_267D_B7FF_41C2_FD4D75CE5015",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 6, 7)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_2B388135_267E_4F6F_4191_5FDEEED90203_camera",
-   "media": "this.panorama_2B388135_267E_4F6F_4191_5FDEEED90203",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 7, 8)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_2B3870AA_267F_CD65_415C_F980C9AE0AF9_camera",
-   "media": "this.panorama_2B3870AA_267F_CD65_415C_F980C9AE0AF9",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 8, 9)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_2B396C99_267E_5527_41C2_69620C2FFFB0_camera",
-   "media": "this.panorama_2B396C99_267E_5527_41C2_69620C2FFFB0",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 9, 10)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_camera",
-   "media": "this.panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 10, 11)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_2B3644FF_267F_D6DB_41C1_83DF84AA12FD_camera",
-   "media": "this.panorama_2B3644FF_267F_D6DB_41C1_83DF84AA12FD",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 11, 12)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_28C46C2C_267E_557D_41BE_49AEF92D7514_camera",
-   "media": "this.panorama_28C46C2C_267E_557D_41BE_49AEF92D7514",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 12, 13)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_2B393024_267E_4D6D_419A_8DDEE1B9EED1_camera",
-   "media": "this.panorama_2B393024_267E_4D6D_419A_8DDEE1B9EED1",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 13, 14)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369_camera",
-   "media": "this.panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 14, 15)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_28C57499_267F_F527_41B2_B3F5708CDB62_camera",
-   "media": "this.panorama_28C57499_267F_F527_41B2_B3F5708CDB62",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 15, 16)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_2B37C77B_267E_73DB_419B_118D1DAF0614_camera",
-   "media": "this.panorama_2B37C77B_267E_73DB_419B_118D1DAF0614",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 16, 17)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_28C90FBE_267E_535D_41B8_5B9BB902D06F_camera",
-   "media": "this.panorama_28C90FBE_267E_535D_41B8_5B9BB902D06F",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 17, 18)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_28C48C10_267E_7525_41B2_CE07544D376E_camera",
-   "media": "this.panorama_28C48C10_267E_7525_41B2_CE07544D376E",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 18, 19)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_camera",
-   "media": "this.panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 19, 20)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_2B3A29D6_267E_FF2D_41BE_B6F10CDABB23_camera",
-   "media": "this.panorama_2B3A29D6_267E_FF2D_41BE_B6F10CDABB23",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 20, 21)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_2B35392F_267D_BF7B_41AF_DD6B16BA0E5D_camera",
-   "media": "this.panorama_2B35392F_267D_BF7B_41AF_DD6B16BA0E5D",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 21, 22)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_2B3618B1_267E_5D67_41AB_A4F2E89E5270_camera",
-   "media": "this.panorama_2B3618B1_267E_5D67_41AB_A4F2E89E5270",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 22, 23)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "camera": "this.panorama_2B3AAB32_267E_B365_419E_BB9E049CE849_camera",
-   "media": "this.panorama_2B3AAB32_267E_B365_419E_BB9E049CE849",
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 23, 24)",
-   "player": "this.MainViewerPanoramaPlayer",
-   "class": "PanoramaPlayListItem"
-  },
-  {
-   "begin": "this.setEndToItemIndex(this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist, 24, 0)",
-   "media": "this.album_382ECE18_2799_F7B5_41C3_522099C910BE",
-   "class": "PhotoAlbumPlayListItem",
-   "player": "this.MainViewerPhotoAlbumPlayer"
-  }
- ]
 },
 {
  "automaticZoomSpeed": 10,
@@ -5933,40 +5729,6 @@
  },
  "class": "PanoramaCamera",
  "id": "panorama_28C46C2C_267E_557D_41BE_49AEF92D7514_camera",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": -91.48,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0C78E896_2888_3CBD_41C3_2F8DD37F7E9D",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -6281,14 +6043,14 @@
    "distance": 1
   },
   {
-   "backwardYaw": -124.17,
+   "backwardYaw": -127.26,
    "class": "AdjacentPanorama",
    "yaw": 112.28,
    "panorama": "this.panorama_2B3DDB1D_267E_D35F_419D_FA6BF969B204",
    "distance": 1
   },
   {
-   "backwardYaw": -126.21,
+   "backwardYaw": -124.51,
    "class": "AdjacentPanorama",
    "yaw": -92.92,
    "panorama": "this.panorama_2B37F63F_267E_555B_41B9_71F1D9ED03C8",
@@ -6305,11 +6067,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": 0,
+  "yaw": -93.2,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "panorama_2B3A29D6_267E_FF2D_41BE_B6F10CDABB23_camera",
+ "id": "camera_006ABA60_2988_3F95_41AA_7ABB1A5CA161",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -6339,11 +6101,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": 70.21,
+  "yaw": 0,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0D69B952_2888_3DB5_41A5_02D36C175CAF",
+ "id": "panorama_2B3A29D6_267E_FF2D_41BE_B6F10CDABB23_camera",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -6653,21 +6415,21 @@
   {
    "backwardYaw": -165.99,
    "class": "AdjacentPanorama",
-   "yaw": -163.62,
+   "yaw": -164.99,
    "panorama": "this.panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF",
    "distance": 1
   },
   {
-   "backwardYaw": 178.86,
+   "backwardYaw": 179.6,
    "class": "AdjacentPanorama",
-   "yaw": 2.62,
+   "yaw": 1.73,
    "panorama": "this.panorama_2B3618B1_267E_5D67_41AB_A4F2E89E5270",
    "distance": 1
   },
   {
    "backwardYaw": -96.9,
    "class": "AdjacentPanorama",
-   "yaw": -86.13,
+   "yaw": -93.34,
    "panorama": "this.panorama_2B3AAB32_267E_B365_419E_BB9E049CE849",
    "distance": 1
   }
@@ -6682,11 +6444,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": -89.15,
+  "yaw": 77.43,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0E1269A7_2888_3C9B_41B2_726EF65BE9BA",
+ "id": "camera_01825AD6_2988_3CBD_41BF_D163D90D3E5F",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -6716,11 +6478,79 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": -177.07,
+  "yaw": -97.18,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0D02C911_2888_3DB4_41B2_4134CA86378C",
+ "id": "camera_0072BA68_2988_3F95_41C1_2D9FBC739875",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": 76.97,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_00444A81_2988_3C94_41B5_458C406AAAB9",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": -88.1,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_00076A19_2988_3FB7_41C2_8C9BED3FEDFE",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -7060,9 +6890,9 @@
  "pitch": 0,
  "adjacentPanoramas": [
   {
-   "backwardYaw": -1.74,
+   "backwardYaw": -1.53,
    "class": "AdjacentPanorama",
-   "yaw": 179.8,
+   "yaw": 179.53,
    "panorama": "this.panorama_28C46C2C_267E_557D_41BE_49AEF92D7514",
    "distance": 1
   }
@@ -7077,11 +6907,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": -0.2,
+  "yaw": -91.98,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0CB7E8BE_2888_3CEC_41C0_38CB7ABA829D",
+ "id": "camera_007AFA74_2988_3C7D_41B8_D3B4A8EA3A07",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -7108,72 +6938,124 @@
  }
 },
 {
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": -83.18,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0E54A9EA_2888_3C95_41B6_303C3EC277B6",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
+ "frames": [
+  {
+   "bottom": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_02661891_2988_3CB4_41B4_05537BEBAA51_0/d/0/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
    },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
+   "front": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_02661891_2988_3CB4_41B4_05537BEBAA51_0/f/0/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
    },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": 0,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "panorama_2B390BD9_267E_B327_41C2_DF275FFDB05A_camera",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
+   "left": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_02661891_2988_3CB4_41B4_05537BEBAA51_0/l/0/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
    },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
+   "top": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_02661891_2988_3CB4_41B4_05537BEBAA51_0/u/0/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
    },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
+   "right": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_02661891_2988_3CB4_41B4_05537BEBAA51_0/r/0/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
+   },
+   "back": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_02661891_2988_3CB4_41B4_05537BEBAA51_0/b/0/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
+   },
+   "class": "CubicPanoramaFrame",
+   "thumbnailUrl": "media/panorama_02661891_2988_3CB4_41B4_05537BEBAA51_t.jpg"
+  }
+ ],
+ "vfov": 180,
+ "hfovMax": 130,
+ "hfovMin": "150%",
+ "label": "WhatsApp Image 2026-02-04 at 16.07.45 (1)",
+ "id": "panorama_02661891_2988_3CB4_41B4_05537BEBAA51",
+ "pitch": 0,
+ "partial": false,
+ "class": "Panorama",
+ "hfov": 360,
+ "thumbnailUrl": "media/panorama_02661891_2988_3CB4_41B4_05537BEBAA51_t.jpg"
 },
 {
  "automaticZoomSpeed": 10,
@@ -7217,7 +7099,7 @@
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "panorama_28CA9D6D_267D_B7FF_41C2_FD4D75CE5015_camera",
+ "id": "panorama_02661891_2988_3CB4_41B4_05537BEBAA51_camera",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -7519,10 +7401,18 @@
  "hfov": 360,
  "overlays": [
   "this.overlay_355F203E_261E_4D5D_41AE_A5789F9A3133",
-  "this.overlay_32BCD29D_261E_CD5F_41B9_30EB6B255F4D"
+  "this.overlay_32BCD29D_261E_CD5F_41B9_30EB6B255F4D",
+  "this.overlay_0B0D0127_28F8_0D9C_41B0_89BC9BC71148"
  ],
  "pitch": 0,
  "adjacentPanoramas": [
+  {
+   "backwardYaw": 2.82,
+   "class": "AdjacentPanorama",
+   "yaw": 135.83,
+   "panorama": "this.panorama_2B35C8E8_2672_5EE5_41B8_8453D34C2DCF",
+   "distance": 1
+  },
   {
    "backwardYaw": -179.42,
    "class": "AdjacentPanorama",
@@ -7531,7 +7421,7 @@
    "distance": 1
   },
   {
-   "backwardYaw": 177.49,
+   "backwardYaw": 177.13,
    "class": "AdjacentPanorama",
    "yaw": 179.56,
    "panorama": "this.panorama_2B3DDB1D_267E_D35F_419D_FA6BF969B204",
@@ -7543,6 +7433,108 @@
  "partial": false,
  "class": "Panorama",
  "thumbnailUrl": "media/panorama_2B390BD9_267E_B327_41C2_DF275FFDB05A_t.jpg"
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": 0,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "panorama_2B390BD9_267E_B327_41C2_DF275FFDB05A_camera",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": -177.18,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_003539F8_2988_3C75_41C1_0C5C577C3579",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": -91.98,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_00610A53_2988_3FBB_41B1_632AB3370EDC",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
 },
 {
  "footerHeight": 5,
@@ -7581,7 +7573,7 @@
   "duration": 500,
   "class": "FadeOutEffect"
  },
- "titleFontSize": "5vmin",
+ "titleFontSize": "35px",
  "minWidth": 20,
  "headerBackgroundColorDirection": "vertical",
  "scrollBarColor": "#000000",
@@ -7718,45 +7710,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": -93.2,
+  "yaw": 0,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0C4F0881_2888_3C97_41A1_249107030C9D",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": -103.46,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0DCE998B_2888_3CAB_41B9_833B713B29DB",
+ "id": "panorama_28CA9D6D_267D_B7FF_41C2_FD4D75CE5015_camera",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -7819,9 +7777,9 @@
 {
  "adjacentPanoramas": [
   {
-   "backwardYaw": 88.57,
+   "backwardYaw": 88.02,
    "class": "AdjacentPanorama",
-   "yaw": 157.51,
+   "yaw": 154.85,
    "panorama": "this.panorama_2B388135_267E_4F6F_4191_5FDEEED90203",
    "distance": 1
   }
@@ -8101,7 +8059,7 @@
  "label": "Suite Room - Toilet",
  "id": "panorama_2B3870AA_267F_CD65_415C_F980C9AE0AF9",
  "overlays": [
-  "this.overlay_3D306BA8_260E_7365_41B4_9CBD71428A82"
+  "this.overlay_0CCBD29F_2898_0CAB_41C1_99AA127012D9"
  ],
  "pitch": 0,
  "partial": false,
@@ -8113,11 +8071,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": 53.79,
+  "yaw": 86.66,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0D54292D_2888_3DEF_41C1_80313A6CF27C",
+ "id": "camera_0055DA95_2988_3CBF_41AC_582DBCE02356",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -8144,183 +8102,106 @@
  }
 },
 {
- "mouseControlMode": "drag_acceleration",
- "viewerArea": "this.MainViewer",
- "displayPlaybackBar": true,
- "class": "PanoramaPlayer",
- "id": "MainViewerPanoramaPlayer",
- "touchControlMode": "drag_rotation",
- "gyroscopeVerticalDraggingEnabled": true
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": -0.47,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_005DDA9E_2988_3CAC_417D_594B9AF66681",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
 },
 {
- "footerHeight": 5,
- "shadowBlurRadius": 6,
- "id": "window_0A7FE6CB_2888_14AB_41B3_6CDFD163A93E",
- "closeButtonPaddingLeft": 0,
- "width": 300,
- "paddingBottom": 0,
- "closeButtonPaddingBottom": 0,
- "scrollBarWidth": 10,
- "closeButtonBorderRadius": 11,
- "borderRadius": 5,
- "shadowOpacity": 0.5,
- "bodyPaddingLeft": 5,
- "closeButtonPressedIconColor": "#FFFFFF",
- "layout": "vertical",
- "closeButtonRollOverBackgroundColor": [
-  "#C13535"
- ],
- "paddingLeft": 0,
- "borderSize": 0,
- "titlePaddingLeft": 5,
- "verticalAlign": "middle",
- "minHeight": 20,
- "headerBackgroundOpacity": 1,
- "titleTextDecoration": "none",
- "headerVerticalAlign": "middle",
- "modal": true,
- "backgroundColorRatios": [],
- "closeButtonBackgroundOpacity": 1,
- "closeButtonIconWidth": 12,
- "bodyBorderSize": 0,
- "scrollBarOpacity": 0.5,
- "hideEffect": {
-  "easing": "cubic_in_out",
-  "duration": 500,
-  "class": "FadeOutEffect"
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": -89.15,
+  "pitch": 0
  },
- "titleFontSize": "5vmin",
- "minWidth": 20,
- "headerBackgroundColorDirection": "vertical",
- "scrollBarColor": "#000000",
- "scrollBarVisible": "rollOver",
- "bodyPaddingTop": 5,
- "gap": 10,
- "height": 300,
- "shadowHorizontalLength": 3,
- "bodyPaddingBottom": 5,
- "closeButtonPaddingTop": 0,
- "title": "Deluxe Room",
- "closeButtonIconHeight": 12,
- "backgroundColor": [],
- "closeButtonBackgroundColor": [
-  "#FFFFFF"
- ],
- "titlePaddingTop": 5,
- "headerPaddingBottom": 10,
- "shadowVerticalLength": 0,
- "paddingTop": 0,
- "veilColor": [
-  "#000000",
-  "#000000"
- ],
- "bodyBackgroundOpacity": 1,
- "titlePaddingRight": 5,
- "headerBorderSize": 0,
- "bodyBackgroundColorDirection": "vertical",
- "veilColorRatios": [
-  0,
-  1
- ],
- "titleFontColor": "#000000",
- "closeButtonRollOverBackgroundColorRatios": [
-  0
- ],
- "shadowSpread": 1,
- "shadow": true,
- "headerBorderColor": "#000000",
- "footerBackgroundColor": [
-  "#FFFFFF",
-  "#EEEEEE",
-  "#DDDDDD"
- ],
- "titlePaddingBottom": 5,
- "footerBackgroundColorDirection": "vertical",
- "footerBackgroundColorRatios": [
-  0,
-  0.9,
-  1
- ],
- "children": [
-  "this.htmlText_0A7416CB_2888_14AB_4171_81ECE95E484D"
- ],
- "closeButtonBackgroundColorDirection": "vertical",
- "veilOpacity": 0.4,
- "veilColorDirection": "horizontal",
- "backgroundOpacity": 1,
- "shadowColor": "#000000",
- "closeButtonBorderColor": "#000000",
- "titleFontWeight": "bold",
- "paddingRight": 0,
- "closeButtonIconLineWidth": 2,
- "veilShowEffect": {
-  "easing": "cubic_in_out",
-  "duration": 500,
-  "class": "FadeInEffect"
+ "class": "PanoramaCamera",
+ "id": "camera_0179EB87_2988_3C9C_41BB_8CEC2A44EBA3",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": 93.95,
+  "pitch": 0
  },
- "overflow": "scroll",
- "headerPaddingLeft": 10,
- "bodyBackgroundColor": [
-  "#FFFFFF",
-  "#DDDDDD",
-  "#FFFFFF"
- ],
- "footerBackgroundOpacity": 1,
- "closeButtonPressedBackgroundColor": [
-  "#3A1D1F"
- ],
- "propagateClick": false,
- "closeButtonRollOverIconColor": "#FFFFFF",
- "headerPaddingRight": 10,
- "closeButtonPressedBackgroundColorRatios": [
-  0
- ],
- "class": "Window",
- "veilHideEffect": {
-  "easing": "cubic_in_out",
-  "duration": 500,
-  "class": "FadeOutEffect"
- },
- "bodyBorderColor": "#000000",
- "headerBackgroundColor": [
-  "#DDDDDD",
-  "#EEEEEE",
-  "#FFFFFF"
- ],
- "footerBorderColor": "#000000",
- "horizontalAlign": "center",
- "titleFontStyle": "normal",
- "backgroundColorDirection": "vertical",
- "footerBorderSize": 0,
- "bodyBackgroundColorRatios": [
-  0,
-  0.5,
-  1
- ],
- "closeButtonIconColor": "#000000",
- "titleFontFamily": "Times New Roman",
- "scrollBarMargin": 2,
- "closeButtonPaddingRight": 0,
- "bodyPaddingRight": 5,
- "closeButtonBackgroundColorRatios": [
-  0.28
- ],
- "headerPaddingTop": 10,
- "showEffect": {
-  "easing": "cubic_in_out",
-  "duration": 500,
-  "class": "FadeInEffect"
- },
- "data": {
-  "name": "Window52772"
- },
- "contentOpaque": false,
- "closeButtonBorderSize": 0,
- "headerBackgroundColorRatios": [
-  0,
-  0.1,
-  1
- ]
+ "class": "PanoramaCamera",
+ "id": "camera_015FAB9C_2988_3CAD_41BB_C40E0DA63B6B",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
 },
 {
  "frames": [
@@ -8597,20 +8478,20 @@
  "id": "panorama_2B388135_267E_4F6F_4191_5FDEEED90203",
  "hfov": 360,
  "overlays": [
-  "this.overlay_3D758906_2615_BF2D_41BA_196C464B0A6B",
+  "this.overlay_0F2DDF1C_2998_15AC_41BB_806F424164BD",
   "this.overlay_3EC5C67B_2612_55DB_41C3_8B16AAA21B23"
  ],
  "pitch": 0,
  "adjacentPanoramas": [
   {
-   "backwardYaw": 157.51,
+   "backwardYaw": 154.85,
    "class": "AdjacentPanorama",
-   "yaw": 88.57,
+   "yaw": 88.02,
    "panorama": "this.panorama_2B3870AA_267F_CD65_415C_F980C9AE0AF9",
    "distance": 1
   },
   {
-   "backwardYaw": -109.79,
+   "backwardYaw": -110.36,
    "class": "AdjacentPanorama",
    "yaw": 116.06,
    "panorama": "this.panorama_28CA9D6D_267D_B7FF_41C2_FD4D75CE5015",
@@ -8661,11 +8542,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": -111.01,
+  "yaw": 52.74,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0E24B9D9_2888_3CB7_41A4_372F1242866F",
+ "id": "camera_019BFAF7_2988_3C7B_41C3_13C6805A9073",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -8695,11 +8576,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": -0.5,
+  "yaw": 85,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0C9088AD_2888_3CEC_41B3_EDE428812148",
+ "id": "camera_01F50B15_2988_3DBF_41A9_0331907DE8C0",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -8729,11 +8610,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": 84.86,
+  "yaw": -94.81,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0C56C870_2888_3C75_41B6_A24FC54C4214",
+ "id": "camera_02874BBA_2988_3CF4_4159_D264BB474831",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -8763,11 +8644,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": -67.72,
+  "yaw": -171.72,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0DE0699B_2888_3CAB_41B6_963B59EF5196",
+ "id": "camera_002A69F0_2988_3C74_41BB_1DEF0271FEE4",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -8797,388 +8678,11 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": -149.45,
+  "yaw": -178.27,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0D45A93A_2888_3DF4_41C2_71FC21D7EF16",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "frames": [
-  {
-   "bottom": {
-    "class": "ImageResource",
-    "levels": [
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/d/0/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 8,
-      "colCount": 8,
-      "width": 4096,
-      "class": "TiledImageResourceLevel",
-      "height": 4096
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/d/1/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 4,
-      "colCount": 4,
-      "width": 2048,
-      "class": "TiledImageResourceLevel",
-      "height": 2048
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/d/2/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 2,
-      "colCount": 2,
-      "width": 1024,
-      "class": "TiledImageResourceLevel",
-      "height": 1024
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/d/3/{row}_{column}.jpg",
-      "tags": [
-       "ondemand",
-       "preload"
-      ],
-      "rowCount": 1,
-      "colCount": 1,
-      "width": 512,
-      "class": "TiledImageResourceLevel",
-      "height": 512
-     }
-    ]
-   },
-   "front": {
-    "class": "ImageResource",
-    "levels": [
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/f/0/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 8,
-      "colCount": 8,
-      "width": 4096,
-      "class": "TiledImageResourceLevel",
-      "height": 4096
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/f/1/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 4,
-      "colCount": 4,
-      "width": 2048,
-      "class": "TiledImageResourceLevel",
-      "height": 2048
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/f/2/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 2,
-      "colCount": 2,
-      "width": 1024,
-      "class": "TiledImageResourceLevel",
-      "height": 1024
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/f/3/{row}_{column}.jpg",
-      "tags": [
-       "ondemand",
-       "preload"
-      ],
-      "rowCount": 1,
-      "colCount": 1,
-      "width": 512,
-      "class": "TiledImageResourceLevel",
-      "height": 512
-     }
-    ]
-   },
-   "left": {
-    "class": "ImageResource",
-    "levels": [
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/l/0/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 8,
-      "colCount": 8,
-      "width": 4096,
-      "class": "TiledImageResourceLevel",
-      "height": 4096
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/l/1/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 4,
-      "colCount": 4,
-      "width": 2048,
-      "class": "TiledImageResourceLevel",
-      "height": 2048
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/l/2/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 2,
-      "colCount": 2,
-      "width": 1024,
-      "class": "TiledImageResourceLevel",
-      "height": 1024
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/l/3/{row}_{column}.jpg",
-      "tags": [
-       "ondemand",
-       "preload"
-      ],
-      "rowCount": 1,
-      "colCount": 1,
-      "width": 512,
-      "class": "TiledImageResourceLevel",
-      "height": 512
-     }
-    ]
-   },
-   "top": {
-    "class": "ImageResource",
-    "levels": [
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/u/0/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 8,
-      "colCount": 8,
-      "width": 4096,
-      "class": "TiledImageResourceLevel",
-      "height": 4096
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/u/1/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 4,
-      "colCount": 4,
-      "width": 2048,
-      "class": "TiledImageResourceLevel",
-      "height": 2048
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/u/2/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 2,
-      "colCount": 2,
-      "width": 1024,
-      "class": "TiledImageResourceLevel",
-      "height": 1024
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/u/3/{row}_{column}.jpg",
-      "tags": [
-       "ondemand",
-       "preload"
-      ],
-      "rowCount": 1,
-      "colCount": 1,
-      "width": 512,
-      "class": "TiledImageResourceLevel",
-      "height": 512
-     }
-    ]
-   },
-   "right": {
-    "class": "ImageResource",
-    "levels": [
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/r/0/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 8,
-      "colCount": 8,
-      "width": 4096,
-      "class": "TiledImageResourceLevel",
-      "height": 4096
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/r/1/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 4,
-      "colCount": 4,
-      "width": 2048,
-      "class": "TiledImageResourceLevel",
-      "height": 2048
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/r/2/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 2,
-      "colCount": 2,
-      "width": 1024,
-      "class": "TiledImageResourceLevel",
-      "height": 1024
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/r/3/{row}_{column}.jpg",
-      "tags": [
-       "ondemand",
-       "preload"
-      ],
-      "rowCount": 1,
-      "colCount": 1,
-      "width": 512,
-      "class": "TiledImageResourceLevel",
-      "height": 512
-     }
-    ]
-   },
-   "back": {
-    "class": "ImageResource",
-    "levels": [
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/b/0/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 8,
-      "colCount": 8,
-      "width": 4096,
-      "class": "TiledImageResourceLevel",
-      "height": 4096
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/b/1/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 4,
-      "colCount": 4,
-      "width": 2048,
-      "class": "TiledImageResourceLevel",
-      "height": 2048
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/b/2/{row}_{column}.jpg",
-      "tags": "ondemand",
-      "rowCount": 2,
-      "colCount": 2,
-      "width": 1024,
-      "class": "TiledImageResourceLevel",
-      "height": 1024
-     },
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/b/3/{row}_{column}.jpg",
-      "tags": [
-       "ondemand",
-       "preload"
-      ],
-      "rowCount": 1,
-      "colCount": 1,
-      "width": 512,
-      "class": "TiledImageResourceLevel",
-      "height": 512
-     }
-    ]
-   },
-   "class": "CubicPanoramaFrame",
-   "thumbnailUrl": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_t.jpg"
-  }
- ],
- "label": "Cafe Satu Kopi - Outdoor",
- "id": "panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF",
- "hfov": 360,
- "overlays": [
-  "this.overlay_3769BBC6_2798_1C9D_41B2_E48CD8EC092D",
-  "this.overlay_37D0259E_279B_F4AD_41C3_8F6B29334926",
-  "this.overlay_36112166_2798_0D9D_41B1_B0EB1D440694"
- ],
- "pitch": 0,
- "adjacentPanoramas": [
-  {
-   "backwardYaw": 93.7,
-   "class": "AdjacentPanorama",
-   "yaw": -152.17,
-   "panorama": "this.panorama_2B3A29D6_267E_FF2D_41BE_B6F10CDABB23",
-   "distance": 1
-  },
-  {
-   "backwardYaw": -163.62,
-   "class": "AdjacentPanorama",
-   "yaw": -165.99,
-   "panorama": "this.panorama_2B35392F_267D_BF7B_41AF_DD6B16BA0E5D",
-   "distance": 1
-  },
-  {
-   "backwardYaw": -100.85,
-   "class": "AdjacentPanorama",
-   "yaw": -103.22,
-   "panorama": "this.panorama_28C48C10_267E_7525_41B2_CE07544D376E",
-   "distance": 1
-  }
- ],
- "vfov": 180,
- "hfovMax": 130,
- "partial": false,
- "class": "Panorama",
- "thumbnailUrl": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_t.jpg"
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": -86.3,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0CCD48EB_2888_3C6B_4197_D82426F031AE",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
-   },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": 76.78,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0C6B889F_2888_3CAB_41BB_E57C4BEDDCFE",
+ "id": "camera_00011A22_2988_3F94_41AC_4BE9873D9BC1",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -9213,6 +8717,334 @@
  },
  "class": "PanoramaCamera",
  "id": "panorama_2B3644FF_267F_D6DB_41C1_83DF84AA12FD_camera",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "frames": [
+  {
+   "bottom": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/d/0/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 8,
+      "colCount": 8,
+      "width": 4096,
+      "class": "TiledImageResourceLevel",
+      "height": 4096
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/d/1/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 4,
+      "colCount": 4,
+      "width": 2048,
+      "class": "TiledImageResourceLevel",
+      "height": 2048
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/d/2/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 2,
+      "colCount": 2,
+      "width": 1024,
+      "class": "TiledImageResourceLevel",
+      "height": 1024
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/d/3/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
+   },
+   "front": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/f/0/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 8,
+      "colCount": 8,
+      "width": 4096,
+      "class": "TiledImageResourceLevel",
+      "height": 4096
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/f/1/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 4,
+      "colCount": 4,
+      "width": 2048,
+      "class": "TiledImageResourceLevel",
+      "height": 2048
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/f/2/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 2,
+      "colCount": 2,
+      "width": 1024,
+      "class": "TiledImageResourceLevel",
+      "height": 1024
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/f/3/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
+   },
+   "left": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/l/0/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 8,
+      "colCount": 8,
+      "width": 4096,
+      "class": "TiledImageResourceLevel",
+      "height": 4096
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/l/1/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 4,
+      "colCount": 4,
+      "width": 2048,
+      "class": "TiledImageResourceLevel",
+      "height": 2048
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/l/2/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 2,
+      "colCount": 2,
+      "width": 1024,
+      "class": "TiledImageResourceLevel",
+      "height": 1024
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/l/3/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
+   },
+   "top": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/u/0/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 8,
+      "colCount": 8,
+      "width": 4096,
+      "class": "TiledImageResourceLevel",
+      "height": 4096
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/u/1/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 4,
+      "colCount": 4,
+      "width": 2048,
+      "class": "TiledImageResourceLevel",
+      "height": 2048
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/u/2/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 2,
+      "colCount": 2,
+      "width": 1024,
+      "class": "TiledImageResourceLevel",
+      "height": 1024
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/u/3/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
+   },
+   "right": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/r/0/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 8,
+      "colCount": 8,
+      "width": 4096,
+      "class": "TiledImageResourceLevel",
+      "height": 4096
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/r/1/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 4,
+      "colCount": 4,
+      "width": 2048,
+      "class": "TiledImageResourceLevel",
+      "height": 2048
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/r/2/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 2,
+      "colCount": 2,
+      "width": 1024,
+      "class": "TiledImageResourceLevel",
+      "height": 1024
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/r/3/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
+   },
+   "back": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/b/0/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 8,
+      "colCount": 8,
+      "width": 4096,
+      "class": "TiledImageResourceLevel",
+      "height": 4096
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/b/1/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 4,
+      "colCount": 4,
+      "width": 2048,
+      "class": "TiledImageResourceLevel",
+      "height": 2048
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/b/2/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 2,
+      "colCount": 2,
+      "width": 1024,
+      "class": "TiledImageResourceLevel",
+      "height": 1024
+     },
+     {
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/b/3/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
+   },
+   "class": "CubicPanoramaFrame",
+   "thumbnailUrl": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_t.jpg"
+  }
+ ],
+ "label": "Deluxe Room Bed",
+ "id": "panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5",
+ "hfov": 360,
+ "overlays": [
+  "this.overlay_3CC8C2A2_2612_4D65_41C0_EF997264116A",
+  "this.overlay_0D401D15_2888_75BF_41B1_85F5501286FA"
+ ],
+ "pitch": 0,
+ "adjacentPanoramas": [
+  {
+   "backwardYaw": -0.81,
+   "class": "AdjacentPanorama",
+   "yaw": 86.8,
+   "panorama": "this.panorama_2B396C99_267E_5527_41C2_69620C2FFFB0",
+   "distance": 1
+  }
+ ],
+ "vfov": 180,
+ "hfovMax": 130,
+ "partial": false,
+ "class": "Panorama",
+ "thumbnailUrl": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_t.jpg"
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": -63.94,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_01AFAAB1_2988_3CF7_41BC_44F288F1B0B6",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -9519,16 +9351,16 @@
  "pitch": 0,
  "adjacentPanoramas": [
   {
-   "backwardYaw": 179.8,
+   "backwardYaw": 179.53,
    "class": "AdjacentPanorama",
-   "yaw": -1.74,
+   "yaw": -1.53,
    "panorama": "this.panorama_2B393024_267E_4D6D_419A_8DDEE1B9EED1",
    "distance": 1
   },
   {
-   "backwardYaw": -89.18,
+   "backwardYaw": -88.43,
    "class": "AdjacentPanorama",
-   "yaw": 88.52,
+   "yaw": 88.02,
    "panorama": "this.panorama_2B396C99_267E_5527_41C2_69620C2FFFB0",
    "distance": 1
   }
@@ -9819,7 +9651,7 @@
  "pitch": 0,
  "adjacentPanoramas": [
   {
-   "backwardYaw": -86.13,
+   "backwardYaw": -93.34,
    "class": "AdjacentPanorama",
    "yaw": -96.9,
    "panorama": "this.panorama_2B35392F_267D_BF7B_41AF_DD6B16BA0E5D",
@@ -9833,43 +9665,305 @@
  "thumbnailUrl": "media/panorama_2B3AAB32_267E_B365_419E_BB9E049CE849_t.jpg"
 },
 {
- "class": "PhotoAlbumPlayer",
- "viewerArea": "this.MainViewer",
- "id": "MainViewerPhotoAlbumPlayer"
-},
-{
- "automaticZoomSpeed": 10,
- "initialPosition": {
-  "class": "PanoramaCameraPosition",
-  "yaw": -89.8,
-  "pitch": 0
- },
- "class": "PanoramaCamera",
- "id": "camera_0C066842_2888_3B95_41B8_B39D39AAA9EE",
- "initialSequence": {
-  "class": "PanoramaCameraSequence",
-  "movements": [
-   {
-    "easing": "cubic_in",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
+ "frames": [
+  {
+   "bottom": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/d/0/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 8,
+      "colCount": 8,
+      "width": 4096,
+      "class": "TiledImageResourceLevel",
+      "height": 4096
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/d/1/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 4,
+      "colCount": 4,
+      "width": 2048,
+      "class": "TiledImageResourceLevel",
+      "height": 2048
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/d/2/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 2,
+      "colCount": 2,
+      "width": 1024,
+      "class": "TiledImageResourceLevel",
+      "height": 1024
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/d/3/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
    },
-   {
-    "easing": "linear",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 323
+   "front": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/f/0/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 8,
+      "colCount": 8,
+      "width": 4096,
+      "class": "TiledImageResourceLevel",
+      "height": 4096
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/f/1/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 4,
+      "colCount": 4,
+      "width": 2048,
+      "class": "TiledImageResourceLevel",
+      "height": 2048
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/f/2/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 2,
+      "colCount": 2,
+      "width": 1024,
+      "class": "TiledImageResourceLevel",
+      "height": 1024
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/f/3/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
    },
-   {
-    "easing": "cubic_out",
-    "class": "DistancePanoramaCameraMovement",
-    "yawSpeed": 7.96,
-    "yawDelta": 18.5
-   }
-  ],
-  "restartMovementOnUserInteraction": false
- }
+   "left": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/l/0/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 8,
+      "colCount": 8,
+      "width": 4096,
+      "class": "TiledImageResourceLevel",
+      "height": 4096
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/l/1/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 4,
+      "colCount": 4,
+      "width": 2048,
+      "class": "TiledImageResourceLevel",
+      "height": 2048
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/l/2/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 2,
+      "colCount": 2,
+      "width": 1024,
+      "class": "TiledImageResourceLevel",
+      "height": 1024
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/l/3/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
+   },
+   "top": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/u/0/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 8,
+      "colCount": 8,
+      "width": 4096,
+      "class": "TiledImageResourceLevel",
+      "height": 4096
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/u/1/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 4,
+      "colCount": 4,
+      "width": 2048,
+      "class": "TiledImageResourceLevel",
+      "height": 2048
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/u/2/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 2,
+      "colCount": 2,
+      "width": 1024,
+      "class": "TiledImageResourceLevel",
+      "height": 1024
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/u/3/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
+   },
+   "right": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/r/0/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 8,
+      "colCount": 8,
+      "width": 4096,
+      "class": "TiledImageResourceLevel",
+      "height": 4096
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/r/1/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 4,
+      "colCount": 4,
+      "width": 2048,
+      "class": "TiledImageResourceLevel",
+      "height": 2048
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/r/2/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 2,
+      "colCount": 2,
+      "width": 1024,
+      "class": "TiledImageResourceLevel",
+      "height": 1024
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/r/3/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
+   },
+   "back": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/b/0/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 8,
+      "colCount": 8,
+      "width": 4096,
+      "class": "TiledImageResourceLevel",
+      "height": 4096
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/b/1/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 4,
+      "colCount": 4,
+      "width": 2048,
+      "class": "TiledImageResourceLevel",
+      "height": 2048
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/b/2/{row}_{column}.jpg",
+      "tags": "ondemand",
+      "rowCount": 2,
+      "colCount": 2,
+      "width": 1024,
+      "class": "TiledImageResourceLevel",
+      "height": 1024
+     },
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0/b/3/{row}_{column}.jpg",
+      "tags": [
+       "ondemand",
+       "preload"
+      ],
+      "rowCount": 1,
+      "colCount": 1,
+      "width": 512,
+      "class": "TiledImageResourceLevel",
+      "height": 512
+     }
+    ]
+   },
+   "class": "CubicPanoramaFrame",
+   "thumbnailUrl": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_t.jpg"
+  }
+ ],
+ "label": "Edu Salon - Depan",
+ "id": "panorama_28C48C10_267E_7525_41B2_CE07544D376E",
+ "hfov": 360,
+ "overlays": [
+  "this.overlay_379D278A_2788_1495_41B8_70069B42F244",
+  "this.overlay_374A6CC5_2788_149F_41C0_E36A4AE0E627"
+ ],
+ "pitch": 0,
+ "adjacentPanoramas": [
+  {
+   "backwardYaw": -103.03,
+   "class": "AdjacentPanorama",
+   "yaw": -102.57,
+   "panorama": "this.panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF",
+   "distance": 1
+  },
+  {
+   "backwardYaw": 179.5,
+   "class": "AdjacentPanorama",
+   "yaw": 27.12,
+   "panorama": "this.panorama_28C90FBE_267E_535D_41B8_5B9BB902D06F",
+   "distance": 1
+  }
+ ],
+ "vfov": 180,
+ "hfovMax": 130,
+ "partial": false,
+ "class": "Panorama",
+ "thumbnailUrl": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_t.jpg"
 },
 {
  "automaticZoomSpeed": 10,
@@ -10185,9 +10279,9 @@
  "pitch": 0,
  "adjacentPanoramas": [
   {
-   "backwardYaw": 90.2,
+   "backwardYaw": 91.9,
    "class": "AdjacentPanorama",
-   "yaw": -91.55,
+   "yaw": -91.48,
    "panorama": "this.panorama_28C57499_267F_F527_41B2_B3F5708CDB62",
    "distance": 1
   }
@@ -10199,13 +10293,47 @@
  "thumbnailUrl": "media/panorama_2B37C77B_267E_73DB_419B_118D1DAF0614_t.jpg"
 },
 {
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": 26.5,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_0289FBC6_2988_3C9C_41BC_55E633294455",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
  "frames": [
   {
    "bottom": {
     "class": "ImageResource",
     "levels": [
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/d/0/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/d/0/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 8,
       "colCount": 8,
@@ -10214,7 +10342,7 @@
       "height": 4096
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/d/1/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/d/1/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 4,
       "colCount": 4,
@@ -10223,7 +10351,7 @@
       "height": 2048
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/d/2/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/d/2/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 2,
       "colCount": 2,
@@ -10232,7 +10360,7 @@
       "height": 1024
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/d/3/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/d/3/{row}_{column}.jpg",
       "tags": [
        "ondemand",
        "preload"
@@ -10249,7 +10377,7 @@
     "class": "ImageResource",
     "levels": [
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/f/0/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/f/0/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 8,
       "colCount": 8,
@@ -10258,7 +10386,7 @@
       "height": 4096
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/f/1/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/f/1/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 4,
       "colCount": 4,
@@ -10267,7 +10395,7 @@
       "height": 2048
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/f/2/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/f/2/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 2,
       "colCount": 2,
@@ -10276,7 +10404,7 @@
       "height": 1024
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/f/3/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/f/3/{row}_{column}.jpg",
       "tags": [
        "ondemand",
        "preload"
@@ -10293,7 +10421,7 @@
     "class": "ImageResource",
     "levels": [
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/l/0/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/l/0/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 8,
       "colCount": 8,
@@ -10302,7 +10430,7 @@
       "height": 4096
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/l/1/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/l/1/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 4,
       "colCount": 4,
@@ -10311,7 +10439,7 @@
       "height": 2048
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/l/2/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/l/2/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 2,
       "colCount": 2,
@@ -10320,7 +10448,7 @@
       "height": 1024
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/l/3/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/l/3/{row}_{column}.jpg",
       "tags": [
        "ondemand",
        "preload"
@@ -10337,7 +10465,7 @@
     "class": "ImageResource",
     "levels": [
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/u/0/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/u/0/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 8,
       "colCount": 8,
@@ -10346,7 +10474,7 @@
       "height": 4096
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/u/1/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/u/1/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 4,
       "colCount": 4,
@@ -10355,7 +10483,7 @@
       "height": 2048
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/u/2/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/u/2/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 2,
       "colCount": 2,
@@ -10364,7 +10492,7 @@
       "height": 1024
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/u/3/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/u/3/{row}_{column}.jpg",
       "tags": [
        "ondemand",
        "preload"
@@ -10381,7 +10509,7 @@
     "class": "ImageResource",
     "levels": [
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/r/0/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/r/0/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 8,
       "colCount": 8,
@@ -10390,7 +10518,7 @@
       "height": 4096
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/r/1/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/r/1/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 4,
       "colCount": 4,
@@ -10399,7 +10527,7 @@
       "height": 2048
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/r/2/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/r/2/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 2,
       "colCount": 2,
@@ -10408,7 +10536,7 @@
       "height": 1024
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/r/3/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/r/3/{row}_{column}.jpg",
       "tags": [
        "ondemand",
        "preload"
@@ -10425,7 +10553,7 @@
     "class": "ImageResource",
     "levels": [
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/b/0/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/b/0/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 8,
       "colCount": 8,
@@ -10434,7 +10562,7 @@
       "height": 4096
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/b/1/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/b/1/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 4,
       "colCount": 4,
@@ -10443,7 +10571,7 @@
       "height": 2048
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/b/2/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/b/2/{row}_{column}.jpg",
       "tags": "ondemand",
       "rowCount": 2,
       "colCount": 2,
@@ -10452,7 +10580,7 @@
       "height": 1024
      },
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0/b/3/{row}_{column}.jpg",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0/b/3/{row}_{column}.jpg",
       "tags": [
        "ondemand",
        "preload"
@@ -10466,30 +10594,38 @@
     ]
    },
    "class": "CubicPanoramaFrame",
-   "thumbnailUrl": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_t.jpg"
+   "thumbnailUrl": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_t.jpg"
   }
  ],
- "label": "Deluxe Room Bed",
- "id": "panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5",
+ "label": "Cafe Satu Kopi - Outdoor",
+ "id": "panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF",
  "hfov": 360,
  "overlays": [
-  "this.overlay_3CFBD414_2612_B52D_4195_CD5213209932",
-  "this.overlay_3CC8C2A2_2612_4D65_41C0_EF997264116A"
+  "this.overlay_37D0259E_279B_F4AD_41C3_8F6B29334926",
+  "this.overlay_36112166_2798_0D9D_41B1_B0EB1D440694",
+  "this.overlay_3769BBC6_2798_1C9D_41B2_E48CD8EC092D"
  ],
  "pitch": 0,
  "adjacentPanoramas": [
   {
-   "backwardYaw": -155.38,
+   "backwardYaw": 96.32,
    "class": "AdjacentPanorama",
-   "yaw": 76.54,
-   "panorama": "this.panorama_2B3644FF_267F_D6DB_41C1_83DF84AA12FD",
+   "yaw": -152.17,
+   "panorama": "this.panorama_2B3A29D6_267E_FF2D_41BE_B6F10CDABB23",
    "distance": 1
   },
   {
-   "backwardYaw": 2.93,
+   "backwardYaw": -164.99,
    "class": "AdjacentPanorama",
-   "yaw": 86.8,
-   "panorama": "this.panorama_2B396C99_267E_5527_41C2_69620C2FFFB0",
+   "yaw": -165.99,
+   "panorama": "this.panorama_2B35392F_267D_BF7B_41AF_DD6B16BA0E5D",
+   "distance": 1
+  },
+  {
+   "backwardYaw": -102.57,
+   "class": "AdjacentPanorama",
+   "yaw": -103.03,
+   "panorama": "this.panorama_28C48C10_267E_7525_41B2_CE07544D376E",
    "distance": 1
   }
  ],
@@ -10497,17 +10633,17 @@
  "hfovMax": 130,
  "partial": false,
  "class": "Panorama",
- "thumbnailUrl": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_t.jpg"
+ "thumbnailUrl": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_t.jpg"
 },
 {
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": 93.87,
+  "yaw": -0.4,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "camera_0C8328B5_2888_3CFF_4186_5CD1E8301852",
+ "id": "camera_010E3B5D_2988_3DAF_41B1_4FBD0F8390A1",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -10537,11 +10673,45 @@
  "automaticZoomSpeed": 10,
  "initialPosition": {
   "class": "PanoramaCameraPosition",
-  "yaw": 0,
+  "yaw": 177.54,
   "pitch": 0
  },
  "class": "PanoramaCamera",
- "id": "panorama_28C48C10_267E_7525_41B2_CE07544D376E_camera",
+ "id": "camera_01B7BABA_2988_3CF5_4180_AA976EE340F2",
+ "initialSequence": {
+  "class": "PanoramaCameraSequence",
+  "movements": [
+   {
+    "easing": "cubic_in",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   },
+   {
+    "easing": "linear",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 323
+   },
+   {
+    "easing": "cubic_out",
+    "class": "DistancePanoramaCameraMovement",
+    "yawSpeed": 7.96,
+    "yawDelta": 18.5
+   }
+  ],
+  "restartMovementOnUserInteraction": false
+ }
+},
+{
+ "automaticZoomSpeed": 10,
+ "initialPosition": {
+  "class": "PanoramaCameraPosition",
+  "yaw": 69.64,
+  "pitch": 0
+ },
+ "class": "PanoramaCamera",
+ "id": "camera_01D11B34_2988_3DFD_41B9_DD1FDE285C0F",
  "initialSequence": {
   "class": "PanoramaCameraSequence",
   "movements": [
@@ -10571,6 +10741,7 @@
  "toolTipPaddingRight": 6,
  "toolTipBorderSize": 1,
  "id": "MainViewer",
+ "left": 0,
  "toolTipPaddingTop": 4,
  "playbackBarProgressBackgroundColorRatios": [
   0
@@ -10655,13 +10826,14 @@
  "toolTipFontFamily": "Arial",
  "vrPointerSelectionColor": "#FF6600",
  "playbackBarBackgroundOpacity": 1,
+ "top": 0,
+ "playbackBarHeadShadowVerticalLength": 0,
+ "class": "ViewerArea",
+ "playbackBarHeadShadowColor": "#000000",
  "playbackBarHeadBackgroundColor": [
   "#111111",
   "#666666"
  ],
- "playbackBarHeadShadowVerticalLength": 0,
- "class": "ViewerArea",
- "playbackBarHeadShadowColor": "#000000",
  "vrPointerSelectionTime": 2000,
  "progressRight": 0,
  "transitionMode": "blending",
@@ -10690,22 +10862,21 @@
  }
 },
 {
- "itemVerticalAlign": "middle",
- "id": "ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A",
+ "id": "ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586",
  "itemLabelFontColor": "#FFFFFF",
- "playList": "this.ThumbnailList_31BBAD70_2612_B7E5_41C2_60D5C9C28F7A_playlist",
+ "playList": "this.ThumbnailList_0E7A5C8F_2988_34AC_415C_FA37E7306586_playlist",
  "paddingBottom": 10,
  "itemThumbnailShadowVerticalLength": 3,
  "scrollBarWidth": 10,
- "right": "14.24%",
+ "right": "29.99%",
  "selectedItemLabelFontWeight": "bold",
- "width": "70.529%",
+ "width": "38.777%",
  "borderRadius": 5,
- "itemLabelGap": 5,
+ "itemLabelGap": 8,
  "itemBackgroundColorDirection": "vertical",
  "paddingLeft": 20,
  "borderSize": 0,
- "minHeight": 1,
+ "minHeight": 20,
  "verticalAlign": "top",
  "backgroundColorRatios": [
   0
@@ -10713,53 +10884,58 @@
  "itemPaddingBottom": 3,
  "itemThumbnailShadowColor": "#000000",
  "itemThumbnailHeight": 75,
+ "selectedItemLabelFontColor": "#FFCC00",
+ "height": 126.9,
  "scrollBarColor": "#FFFFFF",
- "minWidth": 1,
+ "minWidth": 20,
  "itemLabelFontStyle": "normal",
- "backgroundColor": [
-  "#000000"
- ],
  "itemOpacity": 1,
  "scrollBarVisible": "rollOver",
  "itemLabelHorizontalAlign": "center",
- "gap": 10,
- "scrollBarOpacity": 0.5,
+ "gap": 13,
+ "backgroundColor": [
+  "#000000"
+ ],
  "itemMode": "normal",
+ "scrollBarOpacity": 0.5,
  "itemLabelFontFamily": "Arial",
  "itemThumbnailShadowHorizontalLength": 3,
  "itemThumbnailWidth": 75,
  "paddingTop": 10,
+ "itemThumbnailShadowOpacity": 0.27,
  "shadow": false,
- "itemBorderRadius": 0,
- "itemThumbnailShadowOpacity": 0.8,
- "itemThumbnailShadow": true,
  "itemHorizontalAlign": "center",
+ "itemBorderRadius": 0,
  "itemPaddingLeft": 3,
  "itemLabelPosition": "bottom",
+ "itemThumbnailShadow": true,
  "itemThumbnailShadowSpread": 1,
- "backgroundOpacity": 0.2,
+ "backgroundOpacity": 0.33,
  "itemBackgroundOpacity": 0,
- "itemThumbnailBorderRadius": 26,
+ "itemThumbnailBorderRadius": 5,
  "paddingRight": 20,
  "itemPaddingTop": 3,
  "itemBackgroundColor": [],
  "propagateClick": false,
  "itemBackgroundColorRatios": [],
  "class": "ThumbnailList",
+ "rollOverItemLabelFontWeight": "bold",
  "bottom": "0%",
  "itemThumbnailOpacity": 1,
  "horizontalAlign": "left",
+ "rollOverItemBackgroundOpacity": 0,
  "itemPaddingRight": 3,
  "backgroundColorDirection": "vertical",
  "itemLabelFontWeight": "normal",
  "itemLabelTextDecoration": "none",
  "scrollBarMargin": 2,
- "itemThumbnailShadowBlurRadius": 4,
- "itemThumbnailScaleMode": "fit_outside",
+ "itemThumbnailShadowBlurRadius": 8,
+ "itemVerticalAlign": "middle",
  "itemLabelFontSize": 14,
  "data": {
-  "name": "ThumbnailList1355"
+  "name": "ThumbnailList35762"
  },
+ "itemThumbnailScaleMode": "fit_outside",
  "layout": "horizontal"
 },
 {
@@ -10767,7 +10943,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_28C90FBE_267E_535D_41B8_5B9BB902D06F, this.camera_0C9088AD_2888_3CEC_41B3_EDE428812148); this.mainPlayList.set('selectedIndex', 17)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B390BD9_267E_B327_41C2_DF275FFDB05A, this.camera_002DD9E4_2988_3C9C_40FA_7E68E160A180); this.mainPlayList.set('selectedIndex', 2)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -10775,111 +10951,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_353A2F67_2788_159B_41A9_006F4412293C",
-   "yaw": 30.55,
-   "pitch": -45.35,
-   "distance": 50,
-   "hfov": 23.31
-  }
- ],
- "useHandCursor": true,
- "maps": [
-  {
-   "class": "HotspotPanoramaOverlayMap",
-   "yaw": 30.55,
-   "hfov": 23.31,
-   "image": {
-    "class": "ImageResource",
-    "levels": [
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0_HS_3_0_0_map.gif",
-      "width": 26,
-      "class": "ImageResourceLevel",
-      "height": 16
-     }
-    ]
-   },
-   "pitch": -45.35
-  }
- ],
- "id": "overlay_379D278A_2788_1495_41B8_70069B42F244",
- "data": {
-  "label": "Salon"
- },
- "rollOverDisplay": false
-},
-{
- "enabledInCardboard": true,
- "areas": [
-  {
-   "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF, this.camera_0C6B889F_2888_3CAB_41BB_E57C4BEDDCFE); this.mainPlayList.set('selectedIndex', 19)",
-   "class": "HotspotPanoramaOverlayArea"
-  }
- ],
- "class": "HotspotPanoramaOverlay",
- "items": [
-  {
-   "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_3570BB9E_2788_7CAD_41A5_D4767D71AEB2",
-   "yaw": -100.85,
-   "pitch": -51.32,
-   "distance": 50,
-   "hfov": 23.3
-  }
- ],
- "useHandCursor": true,
- "maps": [
-  {
-   "class": "HotspotPanoramaOverlayMap",
-   "yaw": -100.85,
-   "hfov": 23.3,
-   "image": {
-    "class": "ImageResource",
-    "levels": [
-     {
-      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0_HS_4_0_0_map.gif",
-      "width": 26,
-      "class": "ImageResourceLevel",
-      "height": 16
-     }
-    ]
-   },
-   "pitch": -51.32
-  }
- ],
- "id": "overlay_374A6CC5_2788_149F_41C0_E36A4AE0E627",
- "data": {
-  "label": "Cafe Outdoor"
- },
- "rollOverDisplay": false
-},
-{
- "enabledInCardboard": true,
- "areas": [
-  {
-   "mapColor": "#FF0000",
-   "click": "this.mainPlayList.set('selectedIndex', 2)",
-   "class": "HotspotPanoramaOverlayArea"
-  }
- ],
- "class": "HotspotPanoramaOverlay",
- "items": [
-  {
-   "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_301225C0_2612_F725_4170_BC3CE47729B0",
-   "yaw": 4.54,
-   "pitch": -28.12,
+   "image": "this.AnimatedImageResource_02C9FDF1_2898_1477_41BA_E1D304381592",
+   "yaw": 2.82,
+   "pitch": -26.06,
    "distance": 100,
-   "hfov": 29.01
+   "hfov": 29.55
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": 4.54,
-   "hfov": 29.01,
+   "yaw": 2.82,
+   "hfov": 29.55,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -10891,7 +10975,7 @@
      }
     ]
    },
-   "pitch": -28.12
+   "pitch": -26.06
   }
  ],
  "id": "overlay_321A720D_2616_CD3F_41BE_947594EAF101",
@@ -10905,7 +10989,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369, this.camera_0D8B4966_2888_3D9D_41B9_B80618BE90B4); this.mainPlayList.set('selectedIndex', 14)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B3569C4_267D_DF2D_41A7_6E74446C2983, this.camera_002A69F0_2988_3C74_41BB_1DEF0271FEE4); this.mainPlayList.set('selectedIndex', 0)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -10913,8 +10997,54 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_286D43B0_27B8_0CF5_418B_79348BA85C9C",
-   "yaw": 96.82,
+   "image": "this.AnimatedImageResource_0DED32F8_28F8_0C74_4193_8670649977C2",
+   "yaw": 126.37,
+   "pitch": -22.63,
+   "distance": 100,
+   "hfov": 30.36
+  }
+ ],
+ "useHandCursor": true,
+ "maps": [
+  {
+   "class": "HotspotPanoramaOverlayMap",
+   "yaw": 126.37,
+   "hfov": 30.36,
+   "image": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_2B35C8E8_2672_5EE5_41B8_8453D34C2DCF_0_HS_3_0_0_map.gif",
+      "width": 26,
+      "class": "ImageResourceLevel",
+      "height": 16
+     }
+    ]
+   },
+   "pitch": -22.63
+  }
+ ],
+ "id": "overlay_0CA674CA_28F8_3495_41B6_4DBA0F2F9D13",
+ "data": {
+  "label": "Fasat 1"
+ },
+ "rollOverDisplay": false
+},
+{
+ "enabledInCardboard": true,
+ "areas": [
+  {
+   "mapColor": "#FF0000",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369, this.camera_01284B48_2988_3D95_41B0_0C8B05FA1693); this.mainPlayList.set('selectedIndex', 14)",
+   "class": "HotspotPanoramaOverlayArea"
+  }
+ ],
+ "class": "HotspotPanoramaOverlay",
+ "items": [
+  {
+   "class": "HotspotPanoramaOverlayImage",
+   "image": "this.AnimatedImageResource_06089856_2978_1BBD_41B4_594EEEF1A93C",
+   "yaw": 95.79,
    "pitch": -20.68,
    "distance": 100,
    "hfov": 11.77
@@ -10924,7 +11054,7 @@
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": 96.82,
+   "yaw": 95.79,
    "hfov": 11.77,
    "image": {
     "class": "ImageResource",
@@ -10951,7 +11081,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B37C77B_267E_73DB_419B_118D1DAF0614, this.camera_0D99395E_2888_3DAD_41B8_B86055FF0F47); this.mainPlayList.set('selectedIndex', 16)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B37C77B_267E_73DB_419B_118D1DAF0614, this.camera_01258B3C_2988_3DED_41C4_1B63861662AD); this.mainPlayList.set('selectedIndex', 16)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -10959,19 +11089,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_286D13B0_27B8_0CF5_41BE_CCA436252D77",
-   "yaw": 90.2,
-   "pitch": -24.35,
+   "image": "this.AnimatedImageResource_060B0856_2978_1BBD_41BA_8A7BE585232E",
+   "yaw": 91.9,
+   "pitch": -26.06,
    "distance": 50,
-   "hfov": 9.46
+   "hfov": 13.52
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": 90.2,
-   "hfov": 9.46,
+   "yaw": 91.9,
+   "hfov": 13.52,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -10983,7 +11113,7 @@
      }
     ]
    },
-   "pitch": -24.35
+   "pitch": -26.06
   }
  ],
  "id": "overlay_3743BEBD_27B8_74EF_41A7_F114851B9144",
@@ -10997,7 +11127,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5, this.camera_0DCE998B_2888_3CAB_41B9_833B713B29DB); this.mainPlayList.set('selectedIndex', 10)",
+   "click": "this.mainPlayList.set('selectedIndex', 10)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -11005,19 +11135,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_04B93C24_2798_1B9C_41C2_98A06711CCA6",
-   "yaw": -155.38,
-   "pitch": -45.01,
+   "image": "this.AnimatedImageResource_060E4856_2978_1BBD_41BD_531D903E7644",
+   "yaw": -154.83,
+   "pitch": -42.74,
    "distance": 50,
-   "hfov": 19.38
+   "hfov": 25.97
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": -155.38,
-   "hfov": 19.38,
+   "yaw": -154.83,
+   "hfov": 25.97,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -11029,7 +11159,7 @@
      }
     ]
    },
-   "pitch": -45.01
+   "pitch": -42.74
   }
  ],
  "id": "overlay_2869715E_2788_0DAC_4198_98995C378B3C",
@@ -11039,57 +11169,37 @@
  "rollOverDisplay": false
 },
 {
- "enabledInCardboard": true,
- "areas": [
-  {
-   "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_28C90FBE_267E_535D_41B8_5B9BB902D06F, this.camera_0E7689FF_2888_3C6C_41BA_B0894C55780A); this.mainPlayList.set('selectedIndex', 17)",
-   "class": "HotspotPanoramaOverlayArea"
-  }
- ],
- "class": "HotspotPanoramaOverlay",
- "items": [
-  {
-   "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_28F4A025_2798_0B9F_41B6_B2BDC68CBD58",
-   "yaw": -95.39,
-   "pitch": -7.67,
-   "distance": 50,
-   "hfov": 12.74
-  }
- ],
- "useHandCursor": true,
- "maps": [
-  {
-   "class": "HotspotPanoramaOverlayMap",
-   "yaw": -95.39,
-   "hfov": 12.74,
-   "image": {
-    "class": "ImageResource",
-    "levels": [
-     {
-      "url": "media/panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369_0_HS_1_0_0_map.gif",
-      "width": 26,
-      "class": "ImageResourceLevel",
-      "height": 16
-     }
-    ]
-   },
-   "pitch": -7.67
-  }
- ],
- "id": "overlay_3B6666F6_2632_F2ED_41C3_A27983CDC21A",
+ "id": "htmlText_0A7416CB_2888_14AB_4171_81ECE95E484D",
+ "backgroundOpacity": 0,
+ "width": "100%",
+ "paddingBottom": 10,
+ "scrollBarWidth": 10,
+ "borderRadius": 0,
+ "paddingRight": 10,
+ "paddingLeft": 10,
+ "borderSize": 0,
+ "minHeight": 0,
+ "propagateClick": false,
+ "class": "HTMLText",
+ "scrollBarColor": "#000000",
+ "minWidth": 0,
+ "scrollBarOpacity": 0.5,
+ "scrollBarVisible": "rollOver",
+ "scrollBarMargin": 2,
+ "height": "100%",
+ "html": "<div style=\"text-align:left; color:#000; \"><DIV STYLE=\"text-align:left;\"><SPAN STYLE=\"letter-spacing:0px;color:#000000;font-family:Arial, Helvetica, sans-serif;\"><SPAN STYLE=\"font-size:17px;font-family:'Times New Roman', Times, serif;\">Smart TV</SPAN></SPAN></DIV><DIV STYLE=\"text-align:left;\"><SPAN STYLE=\"letter-spacing:0px;color:#000000;font-family:Arial, Helvetica, sans-serif;\"><SPAN STYLE=\"font-size:17px;font-family:'Times New Roman', Times, serif;\">Air Conditioning</SPAN></SPAN></DIV><DIV STYLE=\"text-align:left;\"><SPAN STYLE=\"letter-spacing:0px;color:#000000;font-family:Arial, Helvetica, sans-serif;\"><SPAN STYLE=\"font-size:17px;font-family:'Times New Roman', Times, serif;\">Safety Deposit Box</SPAN></SPAN></DIV><DIV STYLE=\"text-align:left;\"><SPAN STYLE=\"letter-spacing:0px;color:#000000;font-family:Arial, Helvetica, sans-serif;\"><SPAN STYLE=\"font-size:17px;font-family:'Times New Roman', Times, serif;\">Cool Bar</SPAN></SPAN></DIV><DIV STYLE=\"text-align:left;\"><SPAN STYLE=\"letter-spacing:0px;color:#000000;font-family:Arial, Helvetica, sans-serif;\"><SPAN STYLE=\"font-size:17px;font-family:'Times New Roman', Times, serif;\">Wi-Fi</SPAN></SPAN></DIV><DIV STYLE=\"text-align:left;\"><SPAN STYLE=\"letter-spacing:0px;color:#000000;font-family:Arial, Helvetica, sans-serif;\"><SPAN STYLE=\"font-size:17px;font-family:'Times New Roman', Times, serif;\">Standing Shower</SPAN></SPAN></DIV><p STYLE=\"margin:0; line-height:17px;\"><BR STYLE=\"letter-spacing:0px;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;\"/></p></div>",
+ "paddingTop": 10,
  "data": {
-  "label": "Salon"
+  "name": "HTMLText52773"
  },
- "rollOverDisplay": false
+ "shadow": false
 },
 {
  "enabledInCardboard": true,
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B3A29D6_267E_FF2D_41BE_B6F10CDABB23, this.camera_0E24B9D9_2888_3CB7_41A4_372F1242866F); this.mainPlayList.set('selectedIndex', 20)",
+   "click": "this.startPanoramaWithCamera(this.panorama_28C57499_267F_F527_41B2_B3F5708CDB62, this.camera_02B51BB1_2988_3CF7_41AD_08E6C1DD703F); this.mainPlayList.set('selectedIndex', 15)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -11097,65 +11207,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_28F47025_2798_0B9F_41C0_25EDD99641BB",
-   "yaw": -85.31,
-   "pitch": -7.67,
-   "distance": 50,
-   "hfov": 13.56
-  }
- ],
- "useHandCursor": true,
- "maps": [
-  {
-   "class": "HotspotPanoramaOverlayMap",
-   "yaw": -85.31,
-   "hfov": 13.56,
-   "image": {
-    "class": "ImageResource",
-    "levels": [
-     {
-      "url": "media/panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369_0_HS_2_0_0_map.gif",
-      "width": 26,
-      "class": "ImageResourceLevel",
-      "height": 16
-     }
-    ]
-   },
-   "pitch": -7.67
-  }
- ],
- "id": "overlay_28D5C2FE_2798_0C6D_41B5_5A225F590EC7",
- "data": {
-  "label": "Cafe"
- },
- "rollOverDisplay": false
-},
-{
- "enabledInCardboard": true,
- "areas": [
-  {
-   "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_28C57499_267F_F527_41B2_B3F5708CDB62, this.camera_0E54A9EA_2888_3C95_41B6_303C3EC277B6); this.mainPlayList.set('selectedIndex', 15)",
-   "class": "HotspotPanoramaOverlayArea"
-  }
- ],
- "class": "HotspotPanoramaOverlay",
- "items": [
-  {
-   "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_286D83B0_27B8_0CF5_419F_16347D03260A",
-   "yaw": -1.95,
-   "pitch": -50.95,
+   "image": "this.AnimatedImageResource_0DA7CC5B_2888_1BAB_41C0_9BF122705227",
+   "yaw": -3.38,
+   "pitch": -35.55,
    "distance": 100,
-   "hfov": 22.28
+   "hfov": 34.14
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": -1.95,
-   "hfov": 22.28,
+   "yaw": -3.38,
+   "hfov": 34.14,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -11167,12 +11231,12 @@
      }
     ]
    },
-   "pitch": -50.95
+   "pitch": -35.55
   }
  ],
  "id": "overlay_37FE4684_2788_F49D_41C1_4E3F24C783BE",
  "data": {
-  "label": "Hall Belakang"
+  "label": "Superior"
  },
  "rollOverDisplay": false
 },
@@ -11181,7 +11245,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B3DDB1D_267E_D35F_419D_FA6BF969B204, this.camera_0E46D9F6_2888_3C7D_41C1_E40061AA6B3A); this.mainPlayList.set('selectedIndex', 4)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B3DDB1D_267E_D35F_419D_FA6BF969B204, this.camera_02874BBA_2988_3CF4_4159_D264BB474831); this.mainPlayList.set('selectedIndex', 4)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -11189,11 +11253,11 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_286DA3B0_27B8_0CF5_41A7_672E5D8BC07F",
+   "image": "this.AnimatedImageResource_0DA7BC5B_2888_1BAB_41B4_76200C2F15CF",
    "yaw": 90.85,
-   "pitch": -28.16,
+   "pitch": -22.34,
    "distance": 100,
-   "hfov": 23.19
+   "hfov": 24.33
   }
  ],
  "useHandCursor": true,
@@ -11201,7 +11265,7 @@
   {
    "class": "HotspotPanoramaOverlayMap",
    "yaw": 90.85,
-   "hfov": 23.19,
+   "hfov": 24.33,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -11213,12 +11277,12 @@
      }
     ]
    },
-   "pitch": -28.16
+   "pitch": -22.34
   }
  ],
  "id": "overlay_37AE4FED_2788_346C_41B9_2CF26FEC1378",
  "data": {
-  "label": "Hall Belakang"
+  "label": "Resepsionis Belakang"
  },
  "rollOverDisplay": false
 },
@@ -11282,7 +11346,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369, this.camera_0D77F942_2888_3D94_4157_A4BFA4B8B6D0); this.mainPlayList.set('selectedIndex', 14)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B3A29D6_267E_FF2D_41BE_B6F10CDABB23, this.camera_02A1FBA4_2988_3C9D_41AC_F61E8CC0C523); this.mainPlayList.set('selectedIndex', 20)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -11290,19 +11354,111 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_331B26DB_2788_14B4_41C0_B826C022E999",
-   "yaw": -153.75,
-   "pitch": -27.37,
-   "distance": 100,
-   "hfov": 15.81
+   "image": "this.AnimatedImageResource_0DA7CC5B_2888_1BAB_41C0_D590D38922E4",
+   "yaw": -86.05,
+   "pitch": -8.34,
+   "distance": 50,
+   "hfov": 14.99
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": -153.75,
-   "hfov": 15.81,
+   "yaw": -86.05,
+   "hfov": 14.99,
+   "image": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369_0_HS_6_0_0_map.gif",
+      "width": 37,
+      "class": "ImageResourceLevel",
+      "height": 16
+     }
+    ]
+   },
+   "pitch": -8.34
+  }
+ ],
+ "id": "overlay_0EEBC058_2888_0BB5_41BA_9420AD073F88",
+ "data": {
+  "label": "Cafe"
+ },
+ "rollOverDisplay": false
+},
+{
+ "enabledInCardboard": true,
+ "areas": [
+  {
+   "mapColor": "#FF0000",
+   "click": "this.startPanoramaWithCamera(this.panorama_28C90FBE_267E_535D_41B8_5B9BB902D06F, this.camera_0289FBC6_2988_3C9C_41BC_55E633294455); this.mainPlayList.set('selectedIndex', 17)",
+   "class": "HotspotPanoramaOverlayArea"
+  }
+ ],
+ "class": "HotspotPanoramaOverlay",
+ "items": [
+  {
+   "class": "HotspotPanoramaOverlayImage",
+   "image": "this.AnimatedImageResource_0DA63C5B_2888_1BAB_4177_2B72DB36BADC",
+   "yaw": -95,
+   "pitch": -8.42,
+   "distance": 50,
+   "hfov": 14.98
+  }
+ ],
+ "useHandCursor": true,
+ "maps": [
+  {
+   "class": "HotspotPanoramaOverlayMap",
+   "yaw": -95,
+   "hfov": 14.98,
+   "image": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369_0_HS_7_0_0_map.gif",
+      "width": 37,
+      "class": "ImageResourceLevel",
+      "height": 16
+     }
+    ]
+   },
+   "pitch": -8.42
+  }
+ ],
+ "id": "overlay_0E426C65_2888_FB9F_418E_BE0F41ED277E",
+ "data": {
+  "label": "Salon"
+ },
+ "rollOverDisplay": false
+},
+{
+ "enabledInCardboard": true,
+ "areas": [
+  {
+   "mapColor": "#FF0000",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369, this.camera_01F50B15_2988_3DBF_41A9_0331907DE8C0); this.mainPlayList.set('selectedIndex', 14)",
+   "class": "HotspotPanoramaOverlayArea"
+  }
+ ],
+ "class": "HotspotPanoramaOverlay",
+ "items": [
+  {
+   "class": "HotspotPanoramaOverlayImage",
+   "image": "this.AnimatedImageResource_0677CB26_2978_1D9D_41B9_892D2F37B347",
+   "yaw": -153.5,
+   "pitch": -27.92,
+   "distance": 100,
+   "hfov": 20.09
+  }
+ ],
+ "useHandCursor": true,
+ "maps": [
+  {
+   "class": "HotspotPanoramaOverlayMap",
+   "yaw": -153.5,
+   "hfov": 20.09,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -11314,7 +11470,7 @@
      }
     ]
    },
-   "pitch": -27.37
+   "pitch": -27.92
   }
  ],
  "id": "overlay_3743446C_27B8_146D_41B1_2DC8286C9B84",
@@ -11328,7 +11484,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_28C48C10_267E_7525_41B2_CE07544D376E, this.camera_0D45A93A_2888_3DF4_41C2_71FC21D7EF16); this.mainPlayList.set('selectedIndex', 18)",
+   "click": "this.startPanoramaWithCamera(this.panorama_28C48C10_267E_7525_41B2_CE07544D376E, this.camera_01ED7B0B_2988_3DAB_41BE_5B68C47AEE46); this.mainPlayList.set('selectedIndex', 18)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -11336,11 +11492,11 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_331B66DB_2788_14B4_41A6_A345274E4D71",
+   "image": "this.AnimatedImageResource_06779B26_2978_1D9D_41AC_F13C3D52ED53",
    "yaw": 179.5,
-   "pitch": -52.08,
+   "pitch": -40.75,
    "distance": 100,
-   "hfov": 17.18
+   "hfov": 21.18
   }
  ],
  "useHandCursor": true,
@@ -11348,7 +11504,7 @@
   {
    "class": "HotspotPanoramaOverlayMap",
    "yaw": 179.5,
-   "hfov": 17.18,
+   "hfov": 21.18,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -11360,7 +11516,7 @@
      }
     ]
    },
-   "pitch": -52.08
+   "pitch": -40.75
   }
  ],
  "id": "overlay_377592C1_2788_0C97_41BE_5190E0A65485",
@@ -11374,7 +11530,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.mainPlayList.set('selectedIndex', 1)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B35C8E8_2672_5EE5_41B8_8453D34C2DCF, this.camera_01FB2B20_2988_3D95_41B9_F9F609EED664); this.mainPlayList.set('selectedIndex', 1)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -11420,7 +11576,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B37F63F_267E_555B_41B9_71F1D9ED03C8, this.camera_0CDDA8E1_2888_3C94_41C1_78AC3D97C7A7); this.mainPlayList.set('selectedIndex', 5)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B37F63F_267E_555B_41B9_71F1D9ED03C8, this.camera_01B7BABA_2988_3CF5_4180_AA976EE340F2); this.mainPlayList.set('selectedIndex', 5)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -11428,8 +11584,8 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_38AAC1E4_263E_4EED_4189_45C21283880F",
-   "yaw": -95.14,
+   "image": "this.AnimatedImageResource_03A6EFDD_29B8_74AC_41BA_1C8D81205A62",
+   "yaw": -96.17,
    "pitch": -21.47,
    "distance": 100,
    "hfov": 19.37
@@ -11439,7 +11595,7 @@
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": -95.14,
+   "yaw": -96.17,
    "hfov": 19.37,
    "image": {
     "class": "ImageResource",
@@ -11466,7 +11622,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B388135_267E_4F6F_4191_5FDEEED90203, this.camera_0CABD8D3_2888_3CBB_41BC_2B43722F1D6B); this.mainPlayList.set('selectedIndex', 7)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B388135_267E_4F6F_4191_5FDEEED90203, this.camera_01AFAAB1_2988_3CF7_41BC_44F288F1B0B6); this.mainPlayList.set('selectedIndex', 7)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -11474,36 +11630,36 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_38A951E4_263E_4EED_41A6_95F43D685AAF",
-   "yaw": -109.79,
-   "pitch": -27.92,
+   "image": "this.AnimatedImageResource_0DA43C57_2888_1BBB_41C2_AA690C5AA2F8",
+   "yaw": -110.36,
+   "pitch": -27.09,
    "distance": 50,
-   "hfov": 22.52
+   "hfov": 23.42
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": -109.79,
-   "hfov": 22.52,
+   "yaw": -110.36,
+   "hfov": 23.42,
    "image": {
     "class": "ImageResource",
     "levels": [
      {
-      "url": "media/panorama_28CA9D6D_267D_B7FF_41C2_FD4D75CE5015_0_HS_2_0_0_map.gif",
+      "url": "media/panorama_28CA9D6D_267D_B7FF_41C2_FD4D75CE5015_0_HS_3_0_0_map.gif",
       "width": 26,
       "class": "ImageResourceLevel",
       "height": 16
      }
     ]
    },
-   "pitch": -27.92
+   "pitch": -27.09
   }
  ],
- "id": "overlay_3C5F2F4C_2636_533D_41C0_8F8279D110D4",
+ "id": "overlay_0CEAA08A_2888_0C95_41C0_ADA39D02C912",
  "data": {
-  "label": "Suite Bed"
+  "label": "Suit Bed"
  },
  "rollOverDisplay": false
 },
@@ -11512,7 +11668,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B35392F_267D_BF7B_41AF_DD6B16BA0E5D, this.camera_0C0C784B_2888_3B94_41C3_A584E70FEFB7); this.mainPlayList.set('selectedIndex', 21)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B35392F_267D_BF7B_41AF_DD6B16BA0E5D, this.camera_00011A22_2988_3F94_41AC_4BE9873D9BC1); this.mainPlayList.set('selectedIndex', 21)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -11520,19 +11676,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_32C4CC9C_2788_14AD_41AC_C0537E8978B7",
-   "yaw": 178.86,
-   "pitch": -21.74,
+   "image": "this.AnimatedImageResource_0DA18C5F_2888_1BAB_41BA_998937C620C1",
+   "yaw": 179.6,
+   "pitch": -22.36,
    "distance": 100,
-   "hfov": 23.93
+   "hfov": 26.87
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": 178.86,
-   "hfov": 23.93,
+   "yaw": 179.6,
+   "hfov": 26.87,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -11544,12 +11700,12 @@
      }
     ]
    },
-   "pitch": -21.74
+   "pitch": -22.36
   }
  ],
  "id": "overlay_371F4A44_2788_1F9D_41C2_0F840127F54F",
  "data": {
-  "label": "Dalam Restoran"
+  "label": "Restoran"
  },
  "rollOverDisplay": false
 },
@@ -11558,7 +11714,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369, this.camera_0E3229D1_2888_3CB7_41BF_FBFCA9FE7AE7); this.mainPlayList.set('selectedIndex', 14)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369, this.camera_015FAB9C_2988_3CAD_41BB_C40E0DA63B6B); this.mainPlayList.set('selectedIndex', 14)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -11566,19 +11722,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_36515C1E_2798_7BAC_41A9_238D5C7879A3",
-   "yaw": 68.99,
-   "pitch": -23.59,
+   "image": "this.AnimatedImageResource_0DA12C5F_2888_1BAB_41B6_E004F4B8A12B",
+   "yaw": 70.59,
+   "pitch": -25.1,
    "distance": 100,
-   "hfov": 15.55
+   "hfov": 17.36
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": 68.99,
-   "hfov": 15.55,
+   "yaw": 70.59,
+   "hfov": 17.36,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -11590,7 +11746,7 @@
      }
     ]
    },
-   "pitch": -23.59
+   "pitch": -25.1
   }
  ],
  "id": "overlay_377CF4A8_2798_1494_41C2_9284798B5187",
@@ -11604,7 +11760,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF, this.camera_0E0299C0_2888_3C95_4188_0831D9C22B64); this.mainPlayList.set('selectedIndex', 19)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF, this.camera_014BDB8F_2988_3CAB_41BC_687800D3E9C2); this.mainPlayList.set('selectedIndex', 19)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -11612,19 +11768,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_36518C1E_2798_7BAC_41B1_87232BC487C7",
-   "yaw": 93.7,
-   "pitch": -24.28,
+   "image": "this.AnimatedImageResource_0DA10C5F_2888_1BAB_41C3_A04AFE490531",
+   "yaw": 96.32,
+   "pitch": -24.62,
    "distance": 100,
-   "hfov": 15.47
+   "hfov": 17.43
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": 93.7,
-   "hfov": 15.47,
+   "yaw": 96.32,
+   "hfov": 17.43,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -11636,7 +11792,7 @@
      }
     ]
    },
-   "pitch": -24.28
+   "pitch": -24.62
   }
  ],
  "id": "overlay_3683C1E4_2798_0C9D_41B7_08189E4D1B71",
@@ -11650,7 +11806,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_28CA9D6D_267D_B7FF_41C2_FD4D75CE5015, this.camera_0C56C870_2888_3C75_41B6_A24FC54C4214); this.mainPlayList.set('selectedIndex', 6)",
+   "click": "this.startPanoramaWithCamera(this.panorama_28CA9D6D_267D_B7FF_41C2_FD4D75CE5015, this.camera_0018CA4B_2988_3FAB_41B1_4D548C7E41F3); this.mainPlayList.set('selectedIndex', 6)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -11658,19 +11814,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_383D7549_2636_7727_41BE_6FC6CB45EEF8",
-   "yaw": -1.29,
-   "pitch": -48.37,
+   "image": "this.AnimatedImageResource_06132854_2978_1BBD_41C3_0C27FDC58785",
+   "yaw": -2.46,
+   "pitch": -35.12,
    "distance": 100,
-   "hfov": 21.85
+   "hfov": 33.87
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": -1.29,
-   "hfov": 21.85,
+   "yaw": -2.46,
+   "hfov": 33.87,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -11682,7 +11838,7 @@
      }
     ]
    },
-   "pitch": -48.37
+   "pitch": -35.12
   }
  ],
  "id": "overlay_3FB5435A_261D_F325_41BB_D85FACC5D046",
@@ -11696,7 +11852,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B342924_2672_7F6D_41BC_EF60FF649C39, this.camera_0C207868_2888_3B94_41C2_5B01B080D0B0); this.mainPlayList.set('selectedIndex', 3)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B342924_2672_7F6D_41BC_EF60FF649C39, this.camera_001F4A3F_2988_3FEB_41A1_0B25A3466E71); this.mainPlayList.set('selectedIndex', 3)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -11704,19 +11860,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_077F73D7_260F_D32B_41A9_C394250B916C",
-   "yaw": -126.21,
-   "pitch": -30.87,
+   "image": "this.AnimatedImageResource_0613C854_2978_1BBD_41B1_FD370976FB28",
+   "yaw": -124.51,
+   "pitch": -29.84,
    "distance": 100,
-   "hfov": 28.24
+   "hfov": 28.54
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": -126.21,
-   "hfov": 28.24,
+   "yaw": -124.51,
+   "hfov": 28.54,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -11728,7 +11884,7 @@
      }
     ]
    },
-   "pitch": -30.87
+   "pitch": -29.84
   }
  ],
  "id": "overlay_3E000A04_2612_5D2D_41A3_A03502755147",
@@ -11742,7 +11898,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B396C99_267E_5527_41C2_69620C2FFFB0, this.camera_0C39A85F_2888_3BAB_41BE_9EAFBDAD112F); this.mainPlayList.set('selectedIndex', 9)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B396C99_267E_5527_41C2_69620C2FFFB0, this.camera_00165A36_2988_3FFD_41C1_E0A07569BF75); this.mainPlayList.set('selectedIndex', 9)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -11750,19 +11906,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_383DF549_2636_7727_41BD_5EC4C18BCF99",
-   "yaw": 81.76,
-   "pitch": -41.16,
+   "image": "this.AnimatedImageResource_06138854_2978_1BBD_418C_6F81486D57C1",
+   "yaw": 82.82,
+   "pitch": -30.53,
    "distance": 100,
-   "hfov": 24.77
+   "hfov": 34.72
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": 81.76,
-   "hfov": 24.77,
+   "yaw": 82.82,
+   "hfov": 34.72,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -11774,7 +11930,7 @@
      }
     ]
    },
-   "pitch": -41.16
+   "pitch": -30.53
   }
  ],
  "id": "overlay_3F205171_2612_4FE7_41BD_1515A04A6186",
@@ -11843,7 +11999,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B37F63F_267E_555B_41B9_71F1D9ED03C8, this.camera_0C73B88E_2888_3CAD_41B3_F186B3F6D371); this.mainPlayList.set('selectedIndex', 5)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B37F63F_267E_555B_41B9_71F1D9ED03C8, this.camera_0072BA68_2988_3F95_41C1_2D9FBC739875); this.mainPlayList.set('selectedIndex', 5)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -11851,19 +12007,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_28F6E025_2798_0B9F_41B7_D7D9ADC6C642",
-   "yaw": 89.27,
-   "pitch": -30.8,
+   "image": "this.AnimatedImageResource_060C4854_2978_1BBD_41C3_0072151A6DB5",
+   "yaw": 90.94,
+   "pitch": -30.87,
    "distance": 100,
-   "hfov": 20.71
+   "hfov": 25.88
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": 89.27,
-   "hfov": 20.71,
+   "yaw": 90.94,
+   "hfov": 25.88,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -11875,12 +12031,12 @@
      }
     ]
    },
-   "pitch": -30.8
+   "pitch": -30.87
   }
  ],
  "id": "overlay_3C92BF2A_2613_F365_419C_404652F5AE98",
  "data": {
-  "label": "Suite"
+  "label": "Suite Lorong"
  },
  "rollOverDisplay": false
 },
@@ -11889,7 +12045,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_28C46C2C_267E_557D_41BE_49AEF92D7514, this.camera_0C78E896_2888_3CBD_41C3_2F8DD37F7E9D); this.mainPlayList.set('selectedIndex', 12)",
+   "click": "this.startPanoramaWithCamera(this.panorama_28C46C2C_267E_557D_41BE_49AEF92D7514, this.camera_007AFA74_2988_3C7D_41B8_D3B4A8EA3A07); this.mainPlayList.set('selectedIndex', 12)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -11897,19 +12053,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_28F6A025_2798_0B9F_41BE_549A74591766",
-   "yaw": -89.18,
-   "pitch": -27.71,
+   "image": "this.AnimatedImageResource_060C1854_2978_1BBD_41B1_E1B33A3A795F",
+   "yaw": -88.43,
+   "pitch": -27.85,
    "distance": 100,
-   "hfov": 21.35
+   "hfov": 25.45
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": -89.18,
-   "hfov": 21.35,
+   "yaw": -88.43,
+   "hfov": 25.45,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -11921,7 +12077,7 @@
      }
     ]
    },
-   "pitch": -27.71
+   "pitch": -27.85
   }
  ],
  "id": "overlay_3C9AB8BC_2612_FD5D_41BD_D2A4904C5165",
@@ -11935,7 +12091,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5, this.camera_0C4F0881_2888_3C97_41A1_249107030C9D); this.mainPlayList.set('selectedIndex', 10)",
+   "click": "this.startPanoramaWithCamera(this.panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5, this.camera_006ABA60_2988_3F95_41AA_7ABB1A5CA161); this.mainPlayList.set('selectedIndex', 10)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -11943,19 +12099,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_28F68025_2798_0B9F_41A3_169811B4C25B",
-   "yaw": 2.93,
-   "pitch": -52.22,
+   "image": "this.AnimatedImageResource_060CB854_2978_1BBD_4172_48C81A18E44A",
+   "yaw": -0.81,
+   "pitch": -35.33,
    "distance": 100,
-   "hfov": 16.29
+   "hfov": 31.54
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": 2.93,
-   "hfov": 16.29,
+   "yaw": -0.81,
+   "hfov": 31.54,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -11967,12 +12123,12 @@
      }
     ]
    },
-   "pitch": -52.22
+   "pitch": -35.33
   }
  ],
  "id": "overlay_3CC94A87_2612_DD2B_41BE_899D2B22AE52",
  "data": {
-  "label": "Suite Bed"
+  "label": "Deluxe Bed"
  },
  "rollOverDisplay": false
 },
@@ -12036,7 +12192,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B390BD9_267E_B327_41C2_DF275FFDB05A, this.camera_0DF0D993_2888_3CBB_41BF_8D485C464382); this.mainPlayList.set('selectedIndex', 2)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B390BD9_267E_B327_41C2_DF275FFDB05A, this.camera_01641B72_2988_3C75_41C1_199823EFE35F); this.mainPlayList.set('selectedIndex', 2)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12044,19 +12200,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_3013C5C0_2612_F725_41C1_8D48007E1D95",
-   "yaw": 177.49,
-   "pitch": -37.73,
+   "image": "this.AnimatedImageResource_065D0F77_2998_147C_41B6_9EB0CF425B1A",
+   "yaw": 177.13,
+   "pitch": -37.39,
    "distance": 100,
-   "hfov": 26.02
+   "hfov": 26.14
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": 177.49,
-   "hfov": 26.02,
+   "yaw": 177.13,
+   "hfov": 26.14,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -12068,7 +12224,7 @@
      }
     ]
    },
-   "pitch": -37.73
+   "pitch": -37.39
   }
  ],
  "id": "overlay_32810EDF_2612_52DB_41B7_F62D8EBE5AF4",
@@ -12082,7 +12238,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B342924_2672_7F6D_41BC_EF60FF649C39, this.camera_0DE0699B_2888_3CAB_41B6_963B59EF5196); this.mainPlayList.set('selectedIndex', 3)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B342924_2672_7F6D_41BC_EF60FF649C39, this.camera_01763B7D_2988_3C6F_4162_B8D83488D565); this.mainPlayList.set('selectedIndex', 3)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12090,19 +12246,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_3E11FC0F_260E_F53B_4199_051AE25C48A1",
-   "yaw": -124.17,
-   "pitch": -33.96,
+   "image": "this.AnimatedImageResource_0FC3029C_2998_0CAC_41B0_D0F2A5B4956A",
+   "yaw": -127.26,
+   "pitch": -28.12,
    "distance": 100,
-   "hfov": 27.29
+   "hfov": 29.01
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": -124.17,
-   "hfov": 27.29,
+   "yaw": -127.26,
+   "hfov": 29.01,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -12114,7 +12270,7 @@
      }
     ]
    },
-   "pitch": -33.96
+   "pitch": -28.12
   }
  ],
  "id": "overlay_32257679_2613_B5E7_41B1_DECD378D4386",
@@ -12128,7 +12284,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369, this.camera_0E1269A7_2888_3C9B_41B2_726EF65BE9BA); this.mainPlayList.set('selectedIndex', 14)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369, this.camera_0179EB87_2988_3C9C_41BB_8CEC2A44EBA3); this.mainPlayList.set('selectedIndex', 14)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12170,78 +12326,6 @@
  "rollOverDisplay": false
 },
 {
- "class": "PhotoPlayList",
- "id": "album_382ECE18_2799_F7B5_41C3_522099C910BE_AlbumPlayList",
- "items": [
-  {
-   "camera": {
-    "duration": 5000,
-    "initialPosition": {
-     "x": "0.50",
-     "class": "PhotoCameraPosition",
-     "zoomFactor": 1,
-     "y": "0.50"
-    },
-    "easing": "linear",
-    "class": "MovementPhotoCamera",
-    "scaleMode": "fit_outside",
-    "targetPosition": {
-     "x": "0.60",
-     "class": "PhotoCameraPosition",
-     "zoomFactor": 1.1,
-     "y": "0.67"
-    }
-   },
-   "media": "this.album_382ECE18_2799_F7B5_41C3_522099C910BE_0",
-   "class": "PhotoPlayListItem"
-  },
-  {
-   "camera": {
-    "duration": 5000,
-    "initialPosition": {
-     "x": "0.50",
-     "class": "PhotoCameraPosition",
-     "zoomFactor": 1,
-     "y": "0.50"
-    },
-    "easing": "linear",
-    "class": "MovementPhotoCamera",
-    "scaleMode": "fit_outside",
-    "targetPosition": {
-     "x": "0.61",
-     "class": "PhotoCameraPosition",
-     "zoomFactor": 1.1,
-     "y": "0.43"
-    }
-   },
-   "media": "this.album_382ECE18_2799_F7B5_41C3_522099C910BE_2",
-   "class": "PhotoPlayListItem"
-  },
-  {
-   "camera": {
-    "duration": 5000,
-    "initialPosition": {
-     "x": "0.50",
-     "class": "PhotoCameraPosition",
-     "zoomFactor": 1,
-     "y": "0.50"
-    },
-    "easing": "linear",
-    "class": "MovementPhotoCamera",
-    "scaleMode": "fit_outside",
-    "targetPosition": {
-     "x": "0.59",
-     "class": "PhotoCameraPosition",
-     "zoomFactor": 1.1,
-     "y": "0.51"
-    }
-   },
-   "media": "this.album_382ECE18_2799_F7B5_41C3_522099C910BE_3",
-   "class": "PhotoPlayListItem"
-  }
- ]
-},
-{
  "id": "htmlText_0A7A7DDC_2898_34AC_419E_AE1E9E03C180",
  "backgroundOpacity": 0,
  "width": "100%",
@@ -12272,7 +12356,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B3DDB1D_267E_D35F_419D_FA6BF969B204, this.camera_0D247925_2888_3D9F_4133_D65609CBF784); this.mainPlayList.set('selectedIndex', 4)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B3DDB1D_267E_D35F_419D_FA6BF969B204, this.camera_019BFAF7_2988_3C7B_41C3_13C6805A9073); this.mainPlayList.set('selectedIndex', 4)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12318,7 +12402,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B390BD9_267E_B327_41C2_DF275FFDB05A, this.camera_0D32991D_2888_3DAF_41BA_BD5530914577); this.mainPlayList.set('selectedIndex', 2)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B390BD9_267E_B327_41C2_DF275FFDB05A, this.camera_01924AEB_2988_3C6B_41A1_520F9F764707); this.mainPlayList.set('selectedIndex', 2)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12364,7 +12448,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B37F63F_267E_555B_41B9_71F1D9ED03C8, this.camera_0D54292D_2888_3DEF_41C1_80313A6CF27C); this.mainPlayList.set('selectedIndex', 5)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B37F63F_267E_555B_41B9_71F1D9ED03C8, this.camera_01E3FAFF_2988_3C6B_41B6_800C8CED17CC); this.mainPlayList.set('selectedIndex', 5)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12410,7 +12494,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF, this.camera_0DBCE96E_2888_3C6D_4194_947A655B5249); this.mainPlayList.set('selectedIndex', 19)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF, this.camera_013C3B51_2988_3DB4_41B6_20BD20EFADFB); this.mainPlayList.set('selectedIndex', 19)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12418,19 +12502,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_32C72C9C_2788_14AD_41B8_FF7FA03F84CE",
-   "yaw": -163.62,
-   "pitch": -7.74,
+   "image": "this.AnimatedImageResource_0E18C544_2988_159D_41BB_723345A0C003",
+   "yaw": -164.99,
+   "pitch": -8.08,
    "distance": 100,
-   "hfov": 18.18
+   "hfov": 18.16
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": -163.62,
-   "hfov": 18.18,
+   "yaw": -164.99,
+   "hfov": 18.16,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -12442,7 +12526,7 @@
      }
     ]
    },
-   "pitch": -7.74
+   "pitch": -8.08
   }
  ],
  "id": "overlay_370505CC_2798_34AC_417B_77132ED8D25A",
@@ -12456,7 +12540,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B3618B1_267E_5D67_41AB_A4F2E89E5270, this.camera_0DAC7977_2888_3C7C_41A6_2044C29952A5); this.mainPlayList.set('selectedIndex', 22)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B3618B1_267E_5D67_41AB_A4F2E89E5270, this.camera_010E3B5D_2988_3DAF_41B1_4FBD0F8390A1); this.mainPlayList.set('selectedIndex', 22)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12464,19 +12548,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_37DFA4CC_2788_14AD_41B5_1F120A0D68F5",
-   "yaw": 2.62,
-   "pitch": -42.26,
+   "image": "this.AnimatedImageResource_0E18A546_2988_159D_41C0_57901B2DF73A",
+   "yaw": 1.73,
+   "pitch": -45.21,
    "distance": 100,
-   "hfov": 21.3
+   "hfov": 27.82
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": 2.62,
-   "hfov": 21.3,
+   "yaw": 1.73,
+   "hfov": 27.82,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -12488,7 +12572,7 @@
      }
     ]
    },
-   "pitch": -42.26
+   "pitch": -45.21
   }
  ],
  "id": "overlay_3615E5A0_2798_7494_4181_F5A3C54F516C",
@@ -12502,7 +12586,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B3AAB32_267E_B365_419E_BB9E049CE849, this.camera_0DDEE983_2888_3C94_4178_3CEB7AFEC932); this.mainPlayList.set('selectedIndex', 23)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B3AAB32_267E_B365_419E_BB9E049CE849, this.camera_01119B67_2988_3D9C_418C_B3CAC4892330); this.mainPlayList.set('selectedIndex', 23)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12510,19 +12594,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_37DF94CC_2788_14AD_41BB_44DA865C1708",
-   "yaw": -86.13,
-   "pitch": -14.67,
+   "image": "this.AnimatedImageResource_0E188546_2988_159D_417D_BDC81983C76C",
+   "yaw": -93.34,
+   "pitch": -13.64,
    "distance": 100,
-   "hfov": 16.42
+   "hfov": 16.49
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": -86.13,
-   "hfov": 16.42,
+   "yaw": -93.34,
+   "hfov": 16.49,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -12534,7 +12618,7 @@
      }
     ]
    },
-   "pitch": -14.67
+   "pitch": -13.64
   }
  ],
  "id": "overlay_36C96B9F_2788_1CAB_41B0_1BF1819FCD9B",
@@ -12548,7 +12632,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_28C46C2C_267E_557D_41BE_49AEF92D7514, this.camera_0C337857_2888_3BBB_41B7_8D332A317C75); this.mainPlayList.set('selectedIndex', 12)",
+   "click": "this.startPanoramaWithCamera(this.panorama_28C46C2C_267E_557D_41BE_49AEF92D7514, this.camera_000B2A2A_2988_3F94_4103_0BFB1E333600); this.mainPlayList.set('selectedIndex', 12)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12556,19 +12640,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_04B62C24_2798_1B9C_41A9_45C9C34936F2",
-   "yaw": 179.8,
-   "pitch": -6.61,
+   "image": "this.AnimatedImageResource_0DA79C5B_2888_1BAB_4189_696BA6C97703",
+   "yaw": 179.53,
+   "pitch": -7.57,
    "distance": 100,
-   "hfov": 21.22
+   "hfov": 24.45
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": 179.8,
-   "hfov": 21.22,
+   "yaw": 179.53,
+   "hfov": 24.45,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -12580,7 +12664,7 @@
      }
     ]
    },
-   "pitch": -6.61
+   "pitch": -7.57
   }
  ],
  "id": "overlay_286A4D87_2798_149B_4172_2A782B7B389D",
@@ -12594,7 +12678,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B3DDB1D_267E_D35F_419D_FA6BF969B204, this.camera_0C1FF83A_2888_3BF5_41B0_2F27559F004F); this.mainPlayList.set('selectedIndex', 4)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B3DDB1D_267E_D35F_419D_FA6BF969B204, this.camera_003BCA0D_2988_3FAF_41B4_46092B49B480); this.mainPlayList.set('selectedIndex', 4)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12640,7 +12724,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B342924_2672_7F6D_41BC_EF60FF649C39, this.camera_0BE80831_2888_3BF7_419D_2F17415CB8A8); this.mainPlayList.set('selectedIndex', 3)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B342924_2672_7F6D_41BC_EF60FF649C39, this.camera_00317A05_2988_3F9F_41C1_41D735FF97C7); this.mainPlayList.set('selectedIndex', 3)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12682,6 +12766,52 @@
  "rollOverDisplay": false
 },
 {
+ "enabledInCardboard": true,
+ "areas": [
+  {
+   "mapColor": "#FF0000",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B35C8E8_2672_5EE5_41B8_8453D34C2DCF, this.camera_003539F8_2988_3C75_41C1_0C5C577C3579); this.mainPlayList.set('selectedIndex', 1)",
+   "class": "HotspotPanoramaOverlayArea"
+  }
+ ],
+ "class": "HotspotPanoramaOverlay",
+ "items": [
+  {
+   "class": "HotspotPanoramaOverlayImage",
+   "image": "this.AnimatedImageResource_00EE8744_2888_159C_4163_571BA4658F86",
+   "yaw": 135.83,
+   "pitch": -12.2,
+   "distance": 100,
+   "hfov": 21.69
+  }
+ ],
+ "useHandCursor": true,
+ "maps": [
+  {
+   "class": "HotspotPanoramaOverlayMap",
+   "yaw": 135.83,
+   "hfov": 21.69,
+   "image": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_2B390BD9_267E_B327_41C2_DF275FFDB05A_0_HS_3_0_0_map.gif",
+      "width": 26,
+      "class": "ImageResourceLevel",
+      "height": 16
+     }
+    ]
+   },
+   "pitch": -12.2
+  }
+ ],
+ "id": "overlay_0B0D0127_28F8_0D9C_41B0_89BC9BC71148",
+ "data": {
+  "label": "Fasat"
+ },
+ "rollOverDisplay": false
+},
+{
  "id": "htmlText_05358230_2788_0FF5_41A0_D757E2F313FC",
  "backgroundOpacity": 0,
  "width": "100%",
@@ -12712,7 +12842,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B388135_267E_4F6F_4191_5FDEEED90203, this.camera_0C5A5878_2888_3C75_41B0_B871A61A7E0E); this.mainPlayList.set('selectedIndex', 7)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B388135_267E_4F6F_4191_5FDEEED90203, this.camera_00610A53_2988_3FBB_41B1_632AB3370EDC); this.mainPlayList.set('selectedIndex', 7)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12720,71 +12850,45 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_286CE3B0_27B8_0CF5_41A7_6617697525A0",
-   "yaw": 157.51,
-   "pitch": -43.16,
-   "distance": 100,
-   "hfov": 26.6
+   "image": "this.AnimatedImageResource_0DFBFC7A_2898_3475_41B4_0D529E51DD9D",
+   "yaw": 154.85,
+   "pitch": -36.09,
+   "distance": 50,
+   "hfov": 30.8
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": 157.51,
-   "hfov": 26.6,
+   "yaw": 154.85,
+   "hfov": 30.8,
    "image": {
     "class": "ImageResource",
     "levels": [
      {
-      "url": "media/panorama_2B3870AA_267F_CD65_415C_F980C9AE0AF9_0_HS_0_0_0_map.gif",
+      "url": "media/panorama_2B3870AA_267F_CD65_415C_F980C9AE0AF9_0_HS_1_0_0_map.gif",
       "width": 26,
       "class": "ImageResourceLevel",
       "height": 16
      }
     ]
    },
-   "pitch": -43.16
+   "pitch": -36.09
   }
  ],
- "id": "overlay_3D306BA8_260E_7365_41B4_9CBD71428A82",
+ "id": "overlay_0CCBD29F_2898_0CAB_41C1_99AA127012D9",
  "data": {
   "label": "Suite Bed"
  },
  "rollOverDisplay": false
 },
 {
- "id": "htmlText_0A7416CB_2888_14AB_4171_81ECE95E484D",
- "backgroundOpacity": 0,
- "width": "100%",
- "paddingBottom": 10,
- "scrollBarWidth": 10,
- "borderRadius": 0,
- "paddingRight": 10,
- "paddingLeft": 10,
- "borderSize": 0,
- "minHeight": 0,
- "propagateClick": false,
- "class": "HTMLText",
- "scrollBarColor": "#000000",
- "minWidth": 0,
- "scrollBarOpacity": 0.5,
- "scrollBarVisible": "rollOver",
- "scrollBarMargin": 2,
- "height": "100%",
- "html": "<div style=\"text-align:left; color:#000; \"><DIV STYLE=\"text-align:left;\"><SPAN STYLE=\"letter-spacing:0px;color:#000000;font-family:Arial, Helvetica, sans-serif;\"><SPAN STYLE=\"font-size:17px;font-family:'Times New Roman', Times, serif;\">Smart TV</SPAN></SPAN></DIV><DIV STYLE=\"text-align:left;\"><SPAN STYLE=\"letter-spacing:0px;color:#000000;font-family:Arial, Helvetica, sans-serif;\"><SPAN STYLE=\"font-size:17px;font-family:'Times New Roman', Times, serif;\">Air Conditioning</SPAN></SPAN></DIV><DIV STYLE=\"text-align:left;\"><SPAN STYLE=\"letter-spacing:0px;color:#000000;font-family:Arial, Helvetica, sans-serif;\"><SPAN STYLE=\"font-size:17px;font-family:'Times New Roman', Times, serif;\">Safety Deposit Box</SPAN></SPAN></DIV><DIV STYLE=\"text-align:left;\"><SPAN STYLE=\"letter-spacing:0px;color:#000000;font-family:Arial, Helvetica, sans-serif;\"><SPAN STYLE=\"font-size:17px;font-family:'Times New Roman', Times, serif;\">Cool Bar</SPAN></SPAN></DIV><DIV STYLE=\"text-align:left;\"><SPAN STYLE=\"letter-spacing:0px;color:#000000;font-family:Arial, Helvetica, sans-serif;\"><SPAN STYLE=\"font-size:17px;font-family:'Times New Roman', Times, serif;\">Wi-Fi</SPAN></SPAN></DIV><DIV STYLE=\"text-align:left;\"><SPAN STYLE=\"letter-spacing:0px;color:#000000;font-family:Arial, Helvetica, sans-serif;\"><SPAN STYLE=\"font-size:17px;font-family:'Times New Roman', Times, serif;\">Standing Shower</SPAN></SPAN></DIV><p STYLE=\"margin:0; line-height:17px;\"><BR STYLE=\"letter-spacing:0px;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;\"/></p></div>",
- "paddingTop": 10,
- "data": {
-  "name": "HTMLText52773"
- },
- "shadow": false
-},
-{
  "enabledInCardboard": true,
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B3870AA_267F_CD65_415C_F980C9AE0AF9, this.camera_0D67894A_2888_3D94_41A3_F1FBD1B17C17); this.mainPlayList.set('selectedIndex', 8)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B3870AA_267F_CD65_415C_F980C9AE0AF9, this.camera_01CDCB28_2988_3D95_41C0_6DCC515D9CE1); this.mainPlayList.set('selectedIndex', 8)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12792,34 +12896,34 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_28F7D025_2798_0B9F_4176_A00668BF4725",
-   "yaw": 88.57,
-   "pitch": -27.16,
+   "image": "this.AnimatedImageResource_05916D17_2988_35BB_41B7_A10008A6F0EB",
+   "yaw": 88.02,
+   "pitch": -27.71,
    "distance": 50,
-   "hfov": 24.67
+   "hfov": 26.97
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": 88.57,
-   "hfov": 24.67,
+   "yaw": 88.02,
+   "hfov": 26.97,
    "image": {
     "class": "ImageResource",
     "levels": [
      {
-      "url": "media/panorama_2B388135_267E_4F6F_4191_5FDEEED90203_0_HS_0_0_0_map.gif",
+      "url": "media/panorama_2B388135_267E_4F6F_4191_5FDEEED90203_0_HS_2_0_0_map.gif",
       "width": 37,
       "class": "ImageResourceLevel",
       "height": 16
      }
     ]
    },
-   "pitch": -27.16
+   "pitch": -27.71
   }
  ],
- "id": "overlay_3D758906_2615_BF2D_41BA_196C464B0A6B",
+ "id": "overlay_0F2DDF1C_2998_15AC_41BB_806F424164BD",
  "data": {
   "label": "Suite Toilet"
  },
@@ -12830,7 +12934,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_28CA9D6D_267D_B7FF_41C2_FD4D75CE5015, this.camera_0D69B952_2888_3DB5_41A5_02D36C175CAF); this.mainPlayList.set('selectedIndex', 6)",
+   "click": "this.startPanoramaWithCamera(this.panorama_28CA9D6D_267D_B7FF_41C2_FD4D75CE5015, this.camera_01D11B34_2988_3DFD_41B9_DD1FDE285C0F); this.mainPlayList.set('selectedIndex', 6)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12838,7 +12942,7 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_28F78025_2798_0B9F_41C1_28B3513F3236",
+   "image": "this.AnimatedImageResource_06DC1AC9_2988_1C97_41B2_4F8D37C722B4",
    "yaw": 116.06,
    "pitch": -25.16,
    "distance": 50,
@@ -12876,7 +12980,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_28C48C10_267E_7525_41B2_CE07544D376E, this.camera_0CEF08FD_2888_3C6F_41B2_7E7CBDD7A025); this.mainPlayList.set('selectedIndex', 18)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B396C99_267E_5527_41C2_69620C2FFFB0, this.camera_018A7AE2_2988_3C95_41B0_D40340DC0F30); this.mainPlayList.set('selectedIndex', 9)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12884,36 +12988,36 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_363E4DBB_2798_F4EB_41BC_B701DC1544C3",
-   "yaw": -103.22,
-   "pitch": -36.98,
+   "image": "this.AnimatedImageResource_28F5E025_2798_0B9F_41BF_20CC7067256A",
+   "yaw": 86.8,
+   "pitch": -18.27,
    "distance": 100,
-   "hfov": 13.56
+   "hfov": 20.29
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": -103.22,
-   "hfov": 13.56,
+   "yaw": 86.8,
+   "hfov": 20.29,
    "image": {
     "class": "ImageResource",
     "levels": [
      {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0_HS_0_0_0_map.gif",
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0_HS_1_0_0_map.gif",
       "width": 26,
       "class": "ImageResourceLevel",
       "height": 16
      }
     ]
    },
-   "pitch": -36.98
+   "pitch": -18.27
   }
  ],
- "id": "overlay_3769BBC6_2798_1C9D_41B2_E48CD8EC092D",
+ "id": "overlay_3CC8C2A2_2612_4D65_41C0_EF997264116A",
  "data": {
-  "label": "Salon Depan"
+  "label": "Deluxe Lorong"
  },
  "rollOverDisplay": false
 },
@@ -12922,7 +13026,6 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B3A29D6_267E_FF2D_41BE_B6F10CDABB23, this.camera_0CCD48EB_2888_3C6B_4197_D82426F031AE); this.mainPlayList.set('selectedIndex', 20)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12930,36 +13033,36 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_3499CA44_2798_1F9D_41B4_D58886F5AF59",
-   "yaw": -152.17,
-   "pitch": -7.67,
-   "distance": 100,
-   "hfov": 10.29
+   "image": "this.AnimatedImageResource_0DA70C5B_2888_1BAB_41B2_662417F2E5E5",
+   "yaw": 76.23,
+   "pitch": -23.15,
+   "distance": 50,
+   "hfov": 21.84
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": -152.17,
-   "hfov": 10.29,
+   "yaw": 76.23,
+   "hfov": 21.84,
    "image": {
     "class": "ImageResource",
     "levels": [
      {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0_HS_1_0_0_map.gif",
+      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0_HS_2_0_0_map.gif",
       "width": 26,
       "class": "ImageResourceLevel",
       "height": 16
      }
     ]
    },
-   "pitch": -7.67
+   "pitch": -23.15
   }
  ],
- "id": "overlay_37D0259E_279B_F4AD_41C3_8F6B29334926",
+ "id": "overlay_0D401D15_2888_75BF_41B1_85F5501286FA",
  "data": {
-  "label": "Cafe"
+  "label": "Circle Arrow 01a Left"
  },
  "rollOverDisplay": false
 },
@@ -12968,7 +13071,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B35392F_267D_BF7B_41AF_DD6B16BA0E5D, this.camera_0CFF98F6_2888_3C7C_4194_D4B11E9E5448); this.mainPlayList.set('selectedIndex', 21)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B396C99_267E_5527_41C2_69620C2FFFB0, this.camera_01A5DAA5_2988_3C9F_419A_886B1F076FFB); this.mainPlayList.set('selectedIndex', 9)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -12976,65 +13079,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_363E9DBB_2798_F4EB_419D_D676E83C2706",
-   "yaw": -165.99,
-   "pitch": -4.92,
+   "image": "this.AnimatedImageResource_060E1856_2978_1BBD_41A5_D4995309016A",
+   "yaw": 88.02,
+   "pitch": -20.88,
    "distance": 100,
-   "hfov": 9.8
+   "hfov": 21.5
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": -165.99,
-   "hfov": 9.8,
-   "image": {
-    "class": "ImageResource",
-    "levels": [
-     {
-      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0_HS_2_0_0_map.gif",
-      "width": 26,
-      "class": "ImageResourceLevel",
-      "height": 16
-     }
-    ]
-   },
-   "pitch": -4.92
-  }
- ],
- "id": "overlay_36112166_2798_0D9D_41B1_B0EB1D440694",
- "data": {
-  "label": "Restoran"
- },
- "rollOverDisplay": false
-},
-{
- "enabledInCardboard": true,
- "areas": [
-  {
-   "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B396C99_267E_5527_41C2_69620C2FFFB0, this.camera_0CBBF8CB_2888_3C94_416E_5487EA9C0681); this.mainPlayList.set('selectedIndex', 9)",
-   "class": "HotspotPanoramaOverlayArea"
-  }
- ],
- "class": "HotspotPanoramaOverlay",
- "items": [
-  {
-   "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_28F56025_2798_0B9F_41B3_1AE2316B3CC4",
-   "yaw": 88.52,
-   "pitch": -20.33,
-   "distance": 100,
-   "hfov": 20.03
-  }
- ],
- "useHandCursor": true,
- "maps": [
-  {
-   "class": "HotspotPanoramaOverlayMap",
-   "yaw": 88.52,
-   "hfov": 20.03,
+   "yaw": 88.02,
+   "hfov": 21.5,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -13046,7 +13103,7 @@
      }
     ]
    },
-   "pitch": -20.33
+   "pitch": -20.88
   }
  ],
  "id": "overlay_29AFC336_2788_0DFD_41A9_1124E826FC44",
@@ -13060,7 +13117,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B393024_267E_4D6D_419A_8DDEE1B9EED1, this.camera_0CB7E8BE_2888_3CEC_41C0_38CB7ABA829D); this.mainPlayList.set('selectedIndex', 13)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B393024_267E_4D6D_419A_8DDEE1B9EED1, this.camera_005DDA9E_2988_3CAC_417D_594B9AF66681); this.mainPlayList.set('selectedIndex', 13)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -13068,19 +13125,19 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_28F53025_2798_0B9F_41B7_B6E06C95BA75",
-   "yaw": -1.74,
-   "pitch": -20.68,
+   "image": "this.AnimatedImageResource_060EA856_2978_1BBD_41BC_4C84F668D897",
+   "yaw": -1.53,
+   "pitch": -11.48,
    "distance": 100,
-   "hfov": 19.99
+   "hfov": 37.35
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": -1.74,
-   "hfov": 19.99,
+   "yaw": -1.53,
+   "hfov": 37.35,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -13092,7 +13149,7 @@
      }
     ]
    },
-   "pitch": -20.68
+   "pitch": -11.48
   }
  ],
  "id": "overlay_28213E4A_2798_3795_41A5_E01068BA4E6E",
@@ -13106,7 +13163,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B35392F_267D_BF7B_41AF_DD6B16BA0E5D, this.camera_0C8328B5_2888_3CFF_4186_5CD1E8301852); this.mainPlayList.set('selectedIndex', 21)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B35392F_267D_BF7B_41AF_DD6B16BA0E5D, this.camera_0055DA95_2988_3CBF_41AC_582DBCE02356); this.mainPlayList.set('selectedIndex', 21)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -13152,7 +13209,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_28C57499_267F_F527_41B2_B3F5708CDB62, this.camera_0C066842_2888_3B95_41B8_B39D39AAA9EE); this.mainPlayList.set('selectedIndex', 15)",
+   "click": "this.startPanoramaWithCamera(this.panorama_28C90FBE_267E_535D_41B8_5B9BB902D06F, this.camera_004CAA89_2988_3C94_41C3_4B2E44950905); this.mainPlayList.set('selectedIndex', 17)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -13160,19 +13217,111 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_286D33B0_27B8_0CF5_41B5_B9BA842F52BF",
-   "yaw": -91.55,
-   "pitch": -45.69,
+   "image": "this.AnimatedImageResource_02960A00_2988_3F95_41A9_AE8E0EDD4068",
+   "yaw": 27.12,
+   "pitch": -35.4,
    "distance": 50,
-   "hfov": 19.14
+   "hfov": 27.04
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": -91.55,
-   "hfov": 19.14,
+   "yaw": 27.12,
+   "hfov": 27.04,
+   "image": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0_HS_3_0_0_map.gif",
+      "width": 26,
+      "class": "ImageResourceLevel",
+      "height": 16
+     }
+    ]
+   },
+   "pitch": -35.4
+  }
+ ],
+ "id": "overlay_379D278A_2788_1495_41B8_70069B42F244",
+ "data": {
+  "label": "Salon"
+ },
+ "rollOverDisplay": false
+},
+{
+ "enabledInCardboard": true,
+ "areas": [
+  {
+   "mapColor": "#FF0000",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF, this.camera_00444A81_2988_3C94_41B5_458C406AAAB9); this.mainPlayList.set('selectedIndex', 19)",
+   "class": "HotspotPanoramaOverlayArea"
+  }
+ ],
+ "class": "HotspotPanoramaOverlay",
+ "items": [
+  {
+   "class": "HotspotPanoramaOverlayImage",
+   "image": "this.AnimatedImageResource_02968A00_2988_3F95_41B4_D8DAB6CD8BF4",
+   "yaw": -102.57,
+   "pitch": -52.01,
+   "distance": 50,
+   "hfov": 22.95
+  }
+ ],
+ "useHandCursor": true,
+ "maps": [
+  {
+   "class": "HotspotPanoramaOverlayMap",
+   "yaw": -102.57,
+   "hfov": 22.95,
+   "image": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0_HS_4_0_0_map.gif",
+      "width": 26,
+      "class": "ImageResourceLevel",
+      "height": 16
+     }
+    ]
+   },
+   "pitch": -52.01
+  }
+ ],
+ "id": "overlay_374A6CC5_2788_149F_41C0_E36A4AE0E627",
+ "data": {
+  "label": "Cafe Outdoor"
+ },
+ "rollOverDisplay": false
+},
+{
+ "enabledInCardboard": true,
+ "areas": [
+  {
+   "mapColor": "#FF0000",
+   "click": "this.startPanoramaWithCamera(this.panorama_28C57499_267F_F527_41B2_B3F5708CDB62, this.camera_00076A19_2988_3FB7_41C2_8C9BED3FEDFE); this.mainPlayList.set('selectedIndex', 15)",
+   "class": "HotspotPanoramaOverlayArea"
+  }
+ ],
+ "class": "HotspotPanoramaOverlay",
+ "items": [
+  {
+   "class": "HotspotPanoramaOverlayImage",
+   "image": "this.AnimatedImageResource_06775B26_2978_1D9D_41A7_66395818715C",
+   "yaw": -91.48,
+   "pitch": -42.74,
+   "distance": 50,
+   "hfov": 22.55
+  }
+ ],
+ "useHandCursor": true,
+ "maps": [
+  {
+   "class": "HotspotPanoramaOverlayMap",
+   "yaw": -91.48,
+   "hfov": 22.55,
    "image": {
     "class": "ImageResource",
     "levels": [
@@ -13184,7 +13333,7 @@
      }
     ]
    },
-   "pitch": -45.69
+   "pitch": -42.74
   }
  ],
  "id": "overlay_37D13B73_27B8_1C74_41C3_7B9B087E97EC",
@@ -13198,7 +13347,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B3644FF_267F_D6DB_41C1_83DF84AA12FD, this.camera_0D10A908_2888_3D95_41B4_4EF4B671D135); this.mainPlayList.set('selectedIndex', 11)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B3A29D6_267E_FF2D_41BE_B6F10CDABB23, this.camera_01B0EAC2_2988_3C95_41AD_68BDF03A94E9); this.mainPlayList.set('selectedIndex', 20)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -13206,36 +13355,36 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_28F62025_2798_0B9F_41B6_2F9D48840305",
-   "yaw": 76.54,
-   "pitch": -23.8,
-   "distance": 50,
-   "hfov": 23.32
+   "image": "this.AnimatedImageResource_3499CA44_2798_1F9D_41B4_D58886F5AF59",
+   "yaw": -152.17,
+   "pitch": -7.67,
+   "distance": 100,
+   "hfov": 10.29
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": 76.54,
-   "hfov": 23.32,
+   "yaw": -152.17,
+   "hfov": 10.29,
    "image": {
     "class": "ImageResource",
     "levels": [
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0_HS_0_0_0_map.gif",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0_HS_1_0_0_map.gif",
       "width": 26,
       "class": "ImageResourceLevel",
       "height": 16
      }
     ]
    },
-   "pitch": -23.8
+   "pitch": -7.67
   }
  ],
- "id": "overlay_3CFBD414_2612_B52D_4195_CD5213209932",
+ "id": "overlay_37D0259E_279B_F4AD_41C3_8F6B29334926",
  "data": {
-  "label": "Deluxe Toilet"
+  "label": "Cafe"
  },
  "rollOverDisplay": false
 },
@@ -13244,7 +13393,7 @@
  "areas": [
   {
    "mapColor": "#FF0000",
-   "click": "this.startPanoramaWithCamera(this.panorama_2B396C99_267E_5527_41C2_69620C2FFFB0, this.camera_0D02C911_2888_3DB4_41B2_4134CA86378C); this.mainPlayList.set('selectedIndex', 9)",
+   "click": "this.startPanoramaWithCamera(this.panorama_2B35392F_267D_BF7B_41AF_DD6B16BA0E5D, this.camera_01B8DACE_2988_3CAD_41A7_AD4C26B9A875); this.mainPlayList.set('selectedIndex', 21)",
    "class": "HotspotPanoramaOverlayArea"
   }
  ],
@@ -13252,75 +13401,89 @@
  "items": [
   {
    "class": "HotspotPanoramaOverlayImage",
-   "image": "this.AnimatedImageResource_28F5E025_2798_0B9F_41BF_20CC7067256A",
-   "yaw": 86.8,
-   "pitch": -18.27,
+   "image": "this.AnimatedImageResource_363E9DBB_2798_F4EB_419D_D676E83C2706",
+   "yaw": -165.99,
+   "pitch": -4.92,
    "distance": 100,
-   "hfov": 20.29
+   "hfov": 9.8
   }
  ],
  "useHandCursor": true,
  "maps": [
   {
    "class": "HotspotPanoramaOverlayMap",
-   "yaw": 86.8,
-   "hfov": 20.29,
+   "yaw": -165.99,
+   "hfov": 9.8,
    "image": {
     "class": "ImageResource",
     "levels": [
      {
-      "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0_HS_1_0_0_map.gif",
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0_HS_2_0_0_map.gif",
       "width": 26,
       "class": "ImageResourceLevel",
       "height": 16
      }
     ]
    },
-   "pitch": -18.27
+   "pitch": -4.92
   }
  ],
- "id": "overlay_3CC8C2A2_2612_4D65_41C0_EF997264116A",
+ "id": "overlay_36112166_2798_0D9D_41B1_B0EB1D440694",
  "data": {
-  "label": "Deluxe Lorong"
+  "label": "Restoran"
+ },
+ "rollOverDisplay": false
+},
+{
+ "enabledInCardboard": true,
+ "areas": [
+  {
+   "mapColor": "#FF0000",
+   "click": "this.startPanoramaWithCamera(this.panorama_28C48C10_267E_7525_41B2_CE07544D376E, this.camera_01825AD6_2988_3CBD_41BF_D163D90D3E5F); this.mainPlayList.set('selectedIndex', 18)",
+   "class": "HotspotPanoramaOverlayArea"
+  }
+ ],
+ "class": "HotspotPanoramaOverlay",
+ "items": [
+  {
+   "class": "HotspotPanoramaOverlayImage",
+   "image": "this.AnimatedImageResource_0FEA11CC_2988_0CAD_4182_B9FF4E4DDC7A",
+   "yaw": -103.03,
+   "pitch": -31.21,
+   "distance": 100,
+   "hfov": 26.49
+  }
+ ],
+ "useHandCursor": true,
+ "maps": [
+  {
+   "class": "HotspotPanoramaOverlayMap",
+   "yaw": -103.03,
+   "hfov": 26.49,
+   "image": {
+    "class": "ImageResource",
+    "levels": [
+     {
+      "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0_HS_0_0_0_map.gif",
+      "width": 26,
+      "class": "ImageResourceLevel",
+      "height": 16
+     }
+    ]
+   },
+   "pitch": -31.21
+  }
+ ],
+ "id": "overlay_3769BBC6_2798_1C9D_41B2_E48CD8EC092D",
+ "data": {
+  "label": "Salon Depan"
  },
  "rollOverDisplay": false
 },
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_353A2F67_2788_159B_41A9_006F4412293C",
- "colCount": 4,
- "class": "AnimatedImageResource",
- "levels": [
-  {
-   "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0_HS_3_0.png",
-   "width": 1220,
-   "class": "ImageResourceLevel",
-   "height": 1110
-  }
- ],
- "rowCount": 6
-},
-{
- "frameDuration": 41,
- "frameCount": 24,
- "id": "AnimatedImageResource_3570BB9E_2788_7CAD_41A5_D4767D71AEB2",
- "colCount": 4,
- "class": "AnimatedImageResource",
- "levels": [
-  {
-   "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0_HS_4_0.png",
-   "width": 1220,
-   "class": "ImageResourceLevel",
-   "height": 1110
-  }
- ],
- "rowCount": 6
-},
-{
- "frameDuration": 41,
- "frameCount": 24,
- "id": "AnimatedImageResource_301225C0_2612_F725_4170_BC3CE47729B0",
+ "id": "AnimatedImageResource_02C9FDF1_2898_1477_41BA_E1D304381592",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13336,7 +13499,23 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_286D43B0_27B8_0CF5_418B_79348BA85C9C",
+ "id": "AnimatedImageResource_0DED32F8_28F8_0C74_4193_8670649977C2",
+ "colCount": 4,
+ "class": "AnimatedImageResource",
+ "levels": [
+  {
+   "url": "media/panorama_2B35C8E8_2672_5EE5_41B8_8453D34C2DCF_0_HS_3_0.png",
+   "width": 1220,
+   "class": "ImageResourceLevel",
+   "height": 1110
+  }
+ ],
+ "rowCount": 6
+},
+{
+ "frameDuration": 41,
+ "frameCount": 24,
+ "id": "AnimatedImageResource_06089856_2978_1BBD_41B4_594EEEF1A93C",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13352,7 +13531,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_286D13B0_27B8_0CF5_41BE_CCA436252D77",
+ "id": "AnimatedImageResource_060B0856_2978_1BBD_41BA_8A7BE585232E",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13368,7 +13547,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_04B93C24_2798_1B9C_41C2_98A06711CCA6",
+ "id": "AnimatedImageResource_060E4856_2978_1BBD_41BD_531D903E7644",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13384,39 +13563,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_28F4A025_2798_0B9F_41B6_B2BDC68CBD58",
- "colCount": 4,
- "class": "AnimatedImageResource",
- "levels": [
-  {
-   "url": "media/panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369_0_HS_1_0.png",
-   "width": 1220,
-   "class": "ImageResourceLevel",
-   "height": 1110
-  }
- ],
- "rowCount": 6
-},
-{
- "frameDuration": 41,
- "frameCount": 24,
- "id": "AnimatedImageResource_28F47025_2798_0B9F_41C0_25EDD99641BB",
- "colCount": 4,
- "class": "AnimatedImageResource",
- "levels": [
-  {
-   "url": "media/panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369_0_HS_2_0.png",
-   "width": 1220,
-   "class": "ImageResourceLevel",
-   "height": 1110
-  }
- ],
- "rowCount": 6
-},
-{
- "frameDuration": 41,
- "frameCount": 24,
- "id": "AnimatedImageResource_286D83B0_27B8_0CF5_419F_16347D03260A",
+ "id": "AnimatedImageResource_0DA7CC5B_2888_1BAB_41C0_9BF122705227",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13432,7 +13579,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_286DA3B0_27B8_0CF5_41A7_672E5D8BC07F",
+ "id": "AnimatedImageResource_0DA7BC5B_2888_1BAB_41B4_76200C2F15CF",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13448,7 +13595,39 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_331B26DB_2788_14B4_41C0_B826C022E999",
+ "id": "AnimatedImageResource_0DA7CC5B_2888_1BAB_41C0_D590D38922E4",
+ "colCount": 4,
+ "class": "AnimatedImageResource",
+ "levels": [
+  {
+   "url": "media/panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369_0_HS_6_0.png",
+   "width": 1220,
+   "class": "ImageResourceLevel",
+   "height": 780
+  }
+ ],
+ "rowCount": 6
+},
+{
+ "frameDuration": 41,
+ "frameCount": 24,
+ "id": "AnimatedImageResource_0DA63C5B_2888_1BAB_4177_2B72DB36BADC",
+ "colCount": 4,
+ "class": "AnimatedImageResource",
+ "levels": [
+  {
+   "url": "media/panorama_2B3559CE_267D_DF3D_41C2_94E2F8B27369_0_HS_7_0.png",
+   "width": 1220,
+   "class": "ImageResourceLevel",
+   "height": 780
+  }
+ ],
+ "rowCount": 6
+},
+{
+ "frameDuration": 41,
+ "frameCount": 24,
+ "id": "AnimatedImageResource_0677CB26_2978_1D9D_41B9_892D2F37B347",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13464,7 +13643,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_331B66DB_2788_14B4_41A6_A345274E4D71",
+ "id": "AnimatedImageResource_06779B26_2978_1D9D_41AC_F13C3D52ED53",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13496,7 +13675,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_38AAC1E4_263E_4EED_4189_45C21283880F",
+ "id": "AnimatedImageResource_03A6EFDD_29B8_74AC_41BA_1C8D81205A62",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13512,12 +13691,12 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_38A951E4_263E_4EED_41A6_95F43D685AAF",
+ "id": "AnimatedImageResource_0DA43C57_2888_1BBB_41C2_AA690C5AA2F8",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
   {
-   "url": "media/panorama_28CA9D6D_267D_B7FF_41C2_FD4D75CE5015_0_HS_2_0.png",
+   "url": "media/panorama_28CA9D6D_267D_B7FF_41C2_FD4D75CE5015_0_HS_3_0.png",
    "width": 1220,
    "class": "ImageResourceLevel",
    "height": 1110
@@ -13528,7 +13707,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_32C4CC9C_2788_14AD_41AC_C0537E8978B7",
+ "id": "AnimatedImageResource_0DA18C5F_2888_1BAB_41BA_998937C620C1",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13544,7 +13723,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_36515C1E_2798_7BAC_41A9_238D5C7879A3",
+ "id": "AnimatedImageResource_0DA12C5F_2888_1BAB_41B6_E004F4B8A12B",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13560,7 +13739,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_36518C1E_2798_7BAC_41B1_87232BC487C7",
+ "id": "AnimatedImageResource_0DA10C5F_2888_1BAB_41C3_A04AFE490531",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13576,7 +13755,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_383D7549_2636_7727_41BE_6FC6CB45EEF8",
+ "id": "AnimatedImageResource_06132854_2978_1BBD_41C3_0C27FDC58785",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13592,7 +13771,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_077F73D7_260F_D32B_41A9_C394250B916C",
+ "id": "AnimatedImageResource_0613C854_2978_1BBD_41B1_FD370976FB28",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13608,7 +13787,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_383DF549_2636_7727_41BD_5EC4C18BCF99",
+ "id": "AnimatedImageResource_06138854_2978_1BBD_418C_6F81486D57C1",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13624,7 +13803,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_28F6E025_2798_0B9F_41B7_D7D9ADC6C642",
+ "id": "AnimatedImageResource_060C4854_2978_1BBD_41C3_0072151A6DB5",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13640,7 +13819,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_28F6A025_2798_0B9F_41BE_549A74591766",
+ "id": "AnimatedImageResource_060C1854_2978_1BBD_41B1_E1B33A3A795F",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13656,7 +13835,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_28F68025_2798_0B9F_41A3_169811B4C25B",
+ "id": "AnimatedImageResource_060CB854_2978_1BBD_4172_48C81A18E44A",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13672,7 +13851,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_3013C5C0_2612_F725_41C1_8D48007E1D95",
+ "id": "AnimatedImageResource_065D0F77_2998_147C_41B6_9EB0CF425B1A",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13688,7 +13867,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_3E11FC0F_260E_F53B_4199_051AE25C48A1",
+ "id": "AnimatedImageResource_0FC3029C_2998_0CAC_41B0_D0F2A5B4956A",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13768,7 +13947,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_32C72C9C_2788_14AD_41B8_FF7FA03F84CE",
+ "id": "AnimatedImageResource_0E18C544_2988_159D_41BB_723345A0C003",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13784,7 +13963,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_37DFA4CC_2788_14AD_41B5_1F120A0D68F5",
+ "id": "AnimatedImageResource_0E18A546_2988_159D_41C0_57901B2DF73A",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13800,7 +13979,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_37DF94CC_2788_14AD_41BB_44DA865C1708",
+ "id": "AnimatedImageResource_0E188546_2988_159D_417D_BDC81983C76C",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13816,7 +13995,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_04B62C24_2798_1B9C_41A9_45C9C34936F2",
+ "id": "AnimatedImageResource_0DA79C5B_2888_1BAB_4189_696BA6C97703",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13864,12 +14043,12 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_286CE3B0_27B8_0CF5_41A7_6617697525A0",
+ "id": "AnimatedImageResource_00EE8744_2888_159C_4163_571BA4658F86",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
   {
-   "url": "media/panorama_2B3870AA_267F_CD65_415C_F980C9AE0AF9_0_HS_0_0.png",
+   "url": "media/panorama_2B390BD9_267E_B327_41C2_DF275FFDB05A_0_HS_3_0.png",
    "width": 1220,
    "class": "ImageResourceLevel",
    "height": 1110
@@ -13880,12 +14059,28 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_28F7D025_2798_0B9F_4176_A00668BF4725",
+ "id": "AnimatedImageResource_0DFBFC7A_2898_3475_41B4_0D529E51DD9D",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
   {
-   "url": "media/panorama_2B388135_267E_4F6F_4191_5FDEEED90203_0_HS_0_0.png",
+   "url": "media/panorama_2B3870AA_267F_CD65_415C_F980C9AE0AF9_0_HS_1_0.png",
+   "width": 1220,
+   "class": "ImageResourceLevel",
+   "height": 1110
+  }
+ ],
+ "rowCount": 6
+},
+{
+ "frameDuration": 41,
+ "frameCount": 24,
+ "id": "AnimatedImageResource_05916D17_2988_35BB_41B7_A10008A6F0EB",
+ "colCount": 4,
+ "class": "AnimatedImageResource",
+ "levels": [
+  {
+   "url": "media/panorama_2B388135_267E_4F6F_4191_5FDEEED90203_0_HS_2_0.png",
    "width": 1220,
    "class": "ImageResourceLevel",
    "height": 780
@@ -13896,7 +14091,7 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_28F78025_2798_0B9F_41C1_28B3513F3236",
+ "id": "AnimatedImageResource_06DC1AC9_2988_1C97_41B2_4F8D37C722B4",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
@@ -13912,12 +14107,124 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_363E4DBB_2798_F4EB_41BC_B701DC1544C3",
+ "id": "AnimatedImageResource_28F5E025_2798_0B9F_41BF_20CC7067256A",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
   {
-   "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0_HS_0_0.png",
+   "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0_HS_1_0.png",
+   "width": 1220,
+   "class": "ImageResourceLevel",
+   "height": 1110
+  }
+ ],
+ "rowCount": 6
+},
+{
+ "frameDuration": 41,
+ "frameCount": 24,
+ "id": "AnimatedImageResource_0DA70C5B_2888_1BAB_41B2_662417F2E5E5",
+ "colCount": 4,
+ "class": "AnimatedImageResource",
+ "levels": [
+  {
+   "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0_HS_2_0.png",
+   "width": 1220,
+   "class": "ImageResourceLevel",
+   "height": 1110
+  }
+ ],
+ "rowCount": 6
+},
+{
+ "frameDuration": 41,
+ "frameCount": 24,
+ "id": "AnimatedImageResource_060E1856_2978_1BBD_41A5_D4995309016A",
+ "colCount": 4,
+ "class": "AnimatedImageResource",
+ "levels": [
+  {
+   "url": "media/panorama_28C46C2C_267E_557D_41BE_49AEF92D7514_0_HS_0_0.png",
+   "width": 1220,
+   "class": "ImageResourceLevel",
+   "height": 1110
+  }
+ ],
+ "rowCount": 6
+},
+{
+ "frameDuration": 41,
+ "frameCount": 24,
+ "id": "AnimatedImageResource_060EA856_2978_1BBD_41BC_4C84F668D897",
+ "colCount": 4,
+ "class": "AnimatedImageResource",
+ "levels": [
+  {
+   "url": "media/panorama_28C46C2C_267E_557D_41BE_49AEF92D7514_0_HS_1_0.png",
+   "width": 1220,
+   "class": "ImageResourceLevel",
+   "height": 1110
+  }
+ ],
+ "rowCount": 6
+},
+{
+ "frameDuration": 41,
+ "frameCount": 24,
+ "id": "AnimatedImageResource_32C41C9C_2788_14AD_41C0_ECD9E7C3C27E",
+ "colCount": 4,
+ "class": "AnimatedImageResource",
+ "levels": [
+  {
+   "url": "media/panorama_2B3AAB32_267E_B365_419E_BB9E049CE849_0_HS_0_0.png",
+   "width": 1220,
+   "class": "ImageResourceLevel",
+   "height": 1110
+  }
+ ],
+ "rowCount": 6
+},
+{
+ "frameDuration": 41,
+ "frameCount": 24,
+ "id": "AnimatedImageResource_02960A00_2988_3F95_41A9_AE8E0EDD4068",
+ "colCount": 4,
+ "class": "AnimatedImageResource",
+ "levels": [
+  {
+   "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0_HS_3_0.png",
+   "width": 1220,
+   "class": "ImageResourceLevel",
+   "height": 1110
+  }
+ ],
+ "rowCount": 6
+},
+{
+ "frameDuration": 41,
+ "frameCount": 24,
+ "id": "AnimatedImageResource_02968A00_2988_3F95_41B4_D8DAB6CD8BF4",
+ "colCount": 4,
+ "class": "AnimatedImageResource",
+ "levels": [
+  {
+   "url": "media/panorama_28C48C10_267E_7525_41B2_CE07544D376E_0_HS_4_0.png",
+   "width": 1220,
+   "class": "ImageResourceLevel",
+   "height": 1110
+  }
+ ],
+ "rowCount": 6
+},
+{
+ "frameDuration": 41,
+ "frameCount": 24,
+ "id": "AnimatedImageResource_06775B26_2978_1D9D_41A7_66395818715C",
+ "colCount": 4,
+ "class": "AnimatedImageResource",
+ "levels": [
+  {
+   "url": "media/panorama_2B37C77B_267E_73DB_419B_118D1DAF0614_0_HS_0_0.png",
    "width": 1220,
    "class": "ImageResourceLevel",
    "height": 1110
@@ -13960,92 +14267,12 @@
 {
  "frameDuration": 41,
  "frameCount": 24,
- "id": "AnimatedImageResource_28F56025_2798_0B9F_41B3_1AE2316B3CC4",
+ "id": "AnimatedImageResource_0FEA11CC_2988_0CAD_4182_B9FF4E4DDC7A",
  "colCount": 4,
  "class": "AnimatedImageResource",
  "levels": [
   {
-   "url": "media/panorama_28C46C2C_267E_557D_41BE_49AEF92D7514_0_HS_0_0.png",
-   "width": 1220,
-   "class": "ImageResourceLevel",
-   "height": 1110
-  }
- ],
- "rowCount": 6
-},
-{
- "frameDuration": 41,
- "frameCount": 24,
- "id": "AnimatedImageResource_28F53025_2798_0B9F_41B7_B6E06C95BA75",
- "colCount": 4,
- "class": "AnimatedImageResource",
- "levels": [
-  {
-   "url": "media/panorama_28C46C2C_267E_557D_41BE_49AEF92D7514_0_HS_1_0.png",
-   "width": 1220,
-   "class": "ImageResourceLevel",
-   "height": 1110
-  }
- ],
- "rowCount": 6
-},
-{
- "frameDuration": 41,
- "frameCount": 24,
- "id": "AnimatedImageResource_32C41C9C_2788_14AD_41C0_ECD9E7C3C27E",
- "colCount": 4,
- "class": "AnimatedImageResource",
- "levels": [
-  {
-   "url": "media/panorama_2B3AAB32_267E_B365_419E_BB9E049CE849_0_HS_0_0.png",
-   "width": 1220,
-   "class": "ImageResourceLevel",
-   "height": 1110
-  }
- ],
- "rowCount": 6
-},
-{
- "frameDuration": 41,
- "frameCount": 24,
- "id": "AnimatedImageResource_286D33B0_27B8_0CF5_41B5_B9BA842F52BF",
- "colCount": 4,
- "class": "AnimatedImageResource",
- "levels": [
-  {
-   "url": "media/panorama_2B37C77B_267E_73DB_419B_118D1DAF0614_0_HS_0_0.png",
-   "width": 1220,
-   "class": "ImageResourceLevel",
-   "height": 1110
-  }
- ],
- "rowCount": 6
-},
-{
- "frameDuration": 41,
- "frameCount": 24,
- "id": "AnimatedImageResource_28F62025_2798_0B9F_41B6_2F9D48840305",
- "colCount": 4,
- "class": "AnimatedImageResource",
- "levels": [
-  {
-   "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0_HS_0_0.png",
-   "width": 1220,
-   "class": "ImageResourceLevel",
-   "height": 1110
-  }
- ],
- "rowCount": 6
-},
-{
- "frameDuration": 41,
- "frameCount": 24,
- "id": "AnimatedImageResource_28F5E025_2798_0B9F_41BF_20CC7067256A",
- "colCount": 4,
- "class": "AnimatedImageResource",
- "levels": [
-  {
-   "url": "media/panorama_28C5DB04_267E_D32D_419D_8AD498E0F3C5_0_HS_1_0.png",
+   "url": "media/panorama_2B35B9E7_267D_FEEB_41BE_34276BA0B8EF_0_HS_0_0.png",
    "width": 1220,
    "class": "ImageResourceLevel",
    "height": 1110
